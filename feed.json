@@ -3,17 +3,6 @@
 "items": [
 {
 "fuer": "alle",
-"id": "arta-silvesterlauf-26",
-"karte": "Plaça de Joan Ginard, Artà, Mallorca",
-"min": 20,
-"ort": "Artà, Plaça de Joan Ginard",
-"titel": "Volks-Silvesterlauf Sant Silvestre",
-"url": "https://arta.cat/vivintArta/agenda.php",
-"von": "2026-12-31",
-"zeit": "11:00"
-},
-{
-"fuer": "alle",
 "id": "arta-capdany-26",
 "info": "Zweite Runde in der Nacht ab 23:30",
 "karte": "Plaça del Conqueridor, Artà, Mallorca",
@@ -77,12 +66,13 @@
 {
 "fuer": "alle",
 "id": "colonia-ermita-27",
+"info": "Eigenen Imbiss mitbringen, Zustieg auch um 10:00 bei den Cases de Betlem",
 "karte": "Plaça de Sant Pere, Colònia de Sant Pere, Mallorca",
 "min": 10,
 "nah": true,
 "ort": "Colònia de Sant Pere, Treffpunkt Plaça de Sant Pere",
 "titel": "Gemeinsame Wanderung zur Ermita de Betlem",
-"url": "https://arta.cat/vivintArta/agenda.php",
+"url": "https://arta.cat/vivintArta/agendaFitxa.php?id=3452",
 "von": "2027-01-02",
 "zeit": "09:00"
 },
@@ -135,14 +125,15 @@
 {
 "fuer": "familie",
 "id": "colonia-reis-27",
-"info": "Uhrzeit 2027 noch prüfen, 2026 war es 18:00",
-"karte": "Colònia de Sant Pere, Mallorca",
+"info": "Danach mit Trommelgruppe durch den Ort zur Kirche, dort gibt es Geschenke",
+"karte": "Club Nàutic Colònia de Sant Pere, Mallorca",
 "min": 10,
 "nah": true,
-"ort": "Colònia de Sant Pere",
+"ort": "Colònia de Sant Pere, Moll del Club Nàutic",
 "titel": "Ankunft der Heiligen Drei Könige",
-"url": "https://www.majorcadailybulletin.com/holiday/attractions/2025/12/30/139195/everything-you-need-know-about-palma-2026-three-kings-parade-plus-full-list-parades-across-mallorca.html",
-"von": "2027-01-05"
+"url": "https://arta.cat/vivintArta/agendaFitxa.php?id=3454",
+"von": "2027-01-05",
+"zeit": "18:00"
 },
 {
 "fuer": "familie",
@@ -224,18 +215,6 @@
 "url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
 "von": "2026-12-31",
 "zeit": "11:00"
-},
-{
-"fuer": "familie",
-"id": "vila-campanades",
-"info": "Tüte mit zwölf Süßigkeiten für jedes Kind",
-"karte": "Plaça de la Vila, Santa Margalida, Mallorca",
-"min": 30,
-"ort": "Santa Margalida, Plaça de la Vila",
-"titel": "Kindersilvester mit Zauberer",
-"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
-"von": "2026-12-31",
-"zeit": "11:30"
 },
 {
 "fuer": "erwachsene",
@@ -431,17 +410,6 @@
 "zeit": "10:00"
 },
 {
-"fuer": "familie",
-"id": "pollenca-kinder-26",
-"karte": "Plaça Major, Pollença",
-"min": 60,
-"ort": "Pollença, Plaça Major",
-"titel": "Kindersilvester mit Uapidubí",
-"url": "https://uepmallorca.app/cap-dany-2027-a-la-part-forana-campanades-i-revetles/",
-"von": "2026-12-31",
-"zeit": "11:30"
-},
-{
 "fuer": "erwachsene",
 "id": "pollenca-silvester-26",
 "info": "Bis 6 Uhr morgens",
@@ -452,18 +420,6 @@
 "url": "https://uepmallorca.app/cap-dany-2027-a-la-part-forana-campanades-i-revetles/",
 "von": "2026-12-31",
 "zeit": "23:30"
-},
-{
-"fuer": "familie",
-"id": "alcudia-kinder-26",
-"info": "Bis 13:00",
-"karte": "Ajuntament d'Alcúdia, Mallorca",
-"min": 45,
-"ort": "Alcúdia, vor dem Rathaus",
-"titel": "Kinderfest zu Silvester",
-"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/31/2779241/nochevieja-mallorca-donde-celebrar-llegada-2027-pueblo-pueblo.html",
-"von": "2026-12-31",
-"zeit": "11:00"
 },
 {
 "fuer": "alle",
@@ -530,7 +486,7 @@
 "info": "Eintritt kostenpflichtig",
 "karte": "Convent de Sant Domingo, Pollença, Mallorca",
 "min": 55,
-"ort": "Pollença, Convent de Sant Domingo",
+"ort": "Pollença, Església del Roser beim Convent de Sant Domingo",
 "titel": "Konzert von Júlia Colom: „Paradís“",
 "url": "https://uepmallorca.app/pollenca-presenta-la-seva-programacio-cultural-per-a-gener-de-2027/",
 "von": "2027-01-03",
@@ -570,6 +526,40 @@
 "url": "https://ajcapdepera.net/ca/agenda/arribada-dels-reis-capdepera-2",
 "von": "2027-01-05",
 "zeit": "20:30"
+},
+{
+"fuer": "familie",
+"id": "pollenca-kpop-27",
+"info": "Auftritte, Musik und Fotowand",
+"karte": "Plaça Major, Pollença",
+"min": 55,
+"ort": "Pollença, Festzelt Plaça Major",
+"titel": "Kindertag mit K-Pop-Kriegerinnen und Spider-Man",
+"url": "https://www.xn--radiopollena-udb.net/agenda/agenda-del-28-de-desembre-al-3-de-gener/",
+"von": "2027-01-02",
+"zeit": "11:00"
+},
+{
+"fuer": "familie",
+"id": "portpollenca-boten-27",
+"karte": "Port de Pollença, Mallorca",
+"min": 55,
+"ort": "Port de Pollença",
+"titel": "Ankunft der königlichen Boten",
+"url": "https://www.xn--radiopollena-udb.net/agenda/agenda-del-28-de-desembre-al-3-de-gener/",
+"von": "2027-01-02",
+"zeit": "18:00"
+},
+{
+"fuer": "erwachsene",
+"id": "capdepera-roges-27",
+"karte": "Cementiri de Capdepera, Mallorca",
+"min": 30,
+"ort": "Capdepera, Friedhof",
+"titel": "Gedenken an die Roges des Molinar",
+"url": "https://ajcapdepera.net/ca/agenda/homenatge-les-roges-del-molinar-2",
+"von": "2027-01-05",
+"zeit": "16:30"
 }
 ]
 },
@@ -587,9 +577,17 @@
 },
 {
 "airline": "Ryanair",
-"hin": "2027-01-18",
+"hin": "2027-02-01",
+"preis": 17,
+"quelle": "Kayak",
+"url": "https://www.kayak.de/fl%C3%BCge/Bremen-BRE/Palma-de-Mallorca-PMI",
+"zeit": "18:40–21:15"
+},
+{
+"airline": "Ryanair",
+"hin": "2027-01-11",
 "info": "Direktflug vor dem Buchen prüfen",
-"preis": 59,
+"preis": 62,
 "quelle": "Expedia",
 "rueck": "2027-01-21",
 "url": "https://www.expedia.de/lp/fluge/bre/pmi/bremen-nach-palma-de-mallorca",
@@ -633,6 +631,24 @@
 },
 {
 "airline": "Mehrere Fluglinien",
+"hin": "2027-02-26",
+"preis": 144,
+"quelle": "Kayak",
+"rueck": "2027-03-06",
+"url": "https://www.kayak.de/fl%C3%BCge/Bremen-BRE/Palma-de-Mallorca-PMI",
+"zeit": "hin 20:20–22:55, zurück 08:05–10:35"
+},
+{
+"airline": "Eurowings",
+"hin": "2027-04-08",
+"preis": 144,
+"quelle": "momondo",
+"rueck": "2027-04-16",
+"url": "https://www.momondo.de/fluege/bremen/palma-de-mallorca",
+"zeit": "hin 18:45–21:15, zurück 07:50–10:25"
+},
+{
+"airline": "Mehrere Fluglinien",
 "hin": "2027-02-19",
 "preis": 152,
 "quelle": "momondo",
@@ -650,7 +666,7 @@
 {
 "airline": "TUI fly",
 "datum": "2027-01-06",
-"info": "Gefunden bei momondo ohne Angabe, wie alt der Preis ist",
+"info": "Gefunden bei momondo, Seitenstand 30. Dezember",
 "preis": 44,
 "strecke": "Hannover–Palma",
 "url": "https://www.momondo.de/fluege/hannover/palma-de-mallorca",
@@ -659,11 +675,20 @@
 {
 "airline": "TUI fly",
 "datum": "2027-01-08",
-"info": "Gefunden bei momondo ohne Angabe, wie alt der Preis ist",
+"info": "Gefunden bei momondo, Seitenstand 30. Dezember",
 "preis": 43,
 "strecke": "Hannover–Palma",
 "url": "https://www.momondo.de/fluege/hannover/palma-de-mallorca",
 "zeit": "04:50–07:25"
+},
+{
+"airline": "Corendon Airlines Europe",
+"datum": "2027-06-02",
+"info": "Gefunden bei momondo, Seitenstand 30. Dezember",
+"preis": 81,
+"strecke": "Hannover–Palma",
+"url": "https://www.momondo.de/fluege/hannover/palma-de-mallorca",
+"zeit": "06:00–09:00"
 }
 ],
 "freitag": "15:35 ab Hannover, 18:05 an Palma",
@@ -1116,10 +1141,24 @@
 ]
 },
 "meta": {
-"aktualisiert": "2026-12-31T05:47:00+01:00"
+"aktualisiert": "2026-12-31T16:13:00+01:00"
 },
 "news": {
 "items": [
+{
+"datum": "2026-12-31",
+"info": "Mehr als 800 Menschen kamen zu den vorgezogenen Glockenschlägen an der Klosterkirche.",
+"quelle": "Manacor Noticias",
+"titel": "Kindersilvester in Manacor gut besucht",
+"url": "https://www.manacornoticias.com/noticia.php?id=42619"
+},
+{
+"datum": "2026-12-30",
+"info": "Ab dem 1. Januar betreibt der Consell de Mallorca die Strecke selbst, der Vertrag mit dem Betreiber endet vorzeitig.",
+"quelle": "Manacor Noticias",
+"titel": "Inselrat übernimmt die Straße nach Manacor",
+"url": "https://www.manacornoticias.com/noticia.php?id=42616"
+},
 {
 "datum": "2026-12-30",
 "info": "Zwischen Palma und Manacor fahren acht Nachtzüge, am Neujahrstag kommen zwölf weitere Züge dazu.",
@@ -1142,25 +1181,11 @@
 "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/27/2777091/mas-embarcaciones-elementos-nauticos-abandonados-litoral-betlem.html"
 },
 {
-"datum": "2026-12-23",
-"info": "Die Gemeinde Capdepera will das Gebäude kaufen.",
-"quelle": "Ultima Hora",
-"titel": "Ca ses Monges in Cala Ratjada soll öffentlich werden",
-"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/23/2775403/ajuntament-preve-comprar-edificio-ses-monges-cala-rajada.html"
-},
-{
 "datum": "2026-12-19",
 "info": "Am 30. Januar findet dort die zentrale Veranstaltung der Encesa statt.",
 "quelle": "Ultima Hora",
 "titel": "Lichteraktion für Menschenrechte auf der Burg von Capdepera",
 "url": "https://www.ultimahora.es/noticias/part-forana/2026/12/19/2773451/castillo-capdepera-acogera-acto-central-encesa-por-derechos-humanos.html"
-},
-{
-"datum": "2026-12-15",
-"info": "Die Gemeinde bittet Eigentümer, 51 abgestellte Gegenstände freiwillig zu entfernen.",
-"quelle": "Gemeinde Artà",
-"titel": "Cala Mata und Cala Fonda sollen geräumt werden",
-"url": "https://arta.cat/vivintArta/noticia.php?id=3595"
 }
 ]
 },
