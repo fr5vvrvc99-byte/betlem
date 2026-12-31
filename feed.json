@@ -1,0 +1,1227 @@
+{
+"events": {
+"items": [
+{
+"fuer": "alle",
+"id": "arta-silvesterlauf-26",
+"karte": "Plaça de Joan Ginard, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Plaça de Joan Ginard",
+"titel": "Volks-Silvesterlauf Sant Silvestre",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2026-12-31",
+"zeit": "11:00"
+},
+{
+"fuer": "alle",
+"id": "arta-capdany-26",
+"info": "Zweite Runde in der Nacht ab 23:30",
+"karte": "Plaça del Conqueridor, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Festzelt Plaça del Conqueridor",
+"titel": "Silvesterfest mit Musik",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/31/2779241/nochevieja-mallorca-donde-celebrar-llegada-2027-pueblo-pueblo.html",
+"von": "2026-12-31",
+"zeit": "17:00"
+},
+{
+"fuer": "alle",
+"id": "colonia-campanades-26",
+"info": "Zwölf Trauben mitbringen, danach legt DJ Josep Bernat auf",
+"karte": "Plaça de Sant Pere, Colònia de Sant Pere, Mallorca",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Zelt auf der Plaça de Sant Pere",
+"titel": "Silvester mit Glockenschlägen",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/31/2779241/nochevieja-mallorca-donde-celebrar-llegada-2027-pueblo-pueblo.html",
+"von": "2026-12-31",
+"zeit": "23:30"
+},
+{
+"fuer": "erwachsene",
+"id": "capdepera-capdany-26",
+"info": "In der Silvesternacht, beginnt um 00:15 nach Mitternacht",
+"karte": "Plaça des Sitjar, Capdepera",
+"min": 30,
+"ort": "Capdepera, Plaça des Sitjar",
+"pid": "ChIJe_2vTBYWlhIRyqRvpSBSSsU",
+"titel": "Neujahrsparty im Zelt",
+"url": "https://ajcapdepera.net/ca/agenda/festa-de-cap-dany-1",
+"von": "2026-12-31",
+"zeit": "24:15"
+},
+{
+"fuer": "alle",
+"id": "colonia-remullada-27",
+"info": "Achte Auflage",
+"karte": "Platja de Colònia de Sant Pere, Mallorca",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Platgeta",
+"titel": "Neujahrsbaden Remullada Coloniera",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-01",
+"zeit": "12:00"
+},
+{
+"fuer": "alle",
+"id": "portocristo-bad-27",
+"karte": "Platja de Porto Cristo, Mallorca",
+"min": 40,
+"ort": "Porto Cristo",
+"titel": "Neujahrsschwimmen",
+"url": "https://www.mallorca-majorca.de/silvester-mallorca.php",
+"von": "2027-01-01",
+"zeit": "12:00"
+},
+{
+"fuer": "alle",
+"id": "colonia-ermita-27",
+"karte": "Plaça de Sant Pere, Colònia de Sant Pere, Mallorca",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Treffpunkt Plaça de Sant Pere",
+"titel": "Gemeinsame Wanderung zur Ermita de Betlem",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-02",
+"zeit": "09:00"
+},
+{
+"fuer": "familie",
+"id": "arta-kindertag-27",
+"karte": "Na Batlessa, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Gärten von Na Batlessa",
+"titel": "Kindertag im Park",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-02",
+"zeit": "10:00"
+},
+{
+"fuer": "alle",
+"id": "arta-xocojota-27",
+"karte": "Plaça del Conqueridor, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Festzelt Plaça del Conqueridor",
+"titel": "Xocojota: Musik und Essen",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-02",
+"zeit": "18:00"
+},
+{
+"bis": "2027-01-03",
+"fuer": "familie",
+"id": "capdepera-carters-27",
+"info": "Mit Basteln und Kinderprogramm",
+"karte": "Centre Cap Vermell, Cala Ratjada, Mallorca",
+"min": 35,
+"ort": "Cala Ratjada, Auditori im Centre Cap Vermell",
+"titel": "Königliche Postboten sammeln Kinderbriefe",
+"url": "https://ajcapdepera.net/ca/agenda/visita-dels-carters-reials-11",
+"von": "2027-01-02",
+"zeit": "10:00"
+},
+{
+"fuer": "alle",
+"id": "arta-bingo-27",
+"karte": "Plaça del Conqueridor, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Festzelt Plaça del Conqueridor",
+"titel": "Musik-Bingo",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-03",
+"zeit": "18:00"
+},
+{
+"fuer": "familie",
+"id": "colonia-reis-27",
+"info": "Uhrzeit 2027 noch prüfen, 2026 war es 18:00",
+"karte": "Colònia de Sant Pere, Mallorca",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere",
+"titel": "Ankunft der Heiligen Drei Könige",
+"url": "https://www.majorcadailybulletin.com/holiday/attractions/2025/12/30/139195/everything-you-need-know-about-palma-2026-three-kings-parade-plus-full-list-parades-across-mallorca.html",
+"von": "2027-01-05"
+},
+{
+"fuer": "familie",
+"id": "arta-reis-27",
+"karte": "Plaça del Pare Rafel Ginard, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Plaça del Pare Rafel Ginard",
+"titel": "Ankunft der Heiligen Drei Könige",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-05",
+"zeit": "19:00"
+},
+{
+"fuer": "familie",
+"id": "manacor-reis-27",
+"karte": "Avinguda del Parc, Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, ab Avinguda del Parc",
+"titel": "Dreikönigsumzug",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-05",
+"zeit": "19:00"
+},
+{
+"fuer": "familie",
+"id": "calaratjada-reis-27",
+"info": "Umzug vom Hafen zur Kirche, Uhrzeit bei der Gemeinde prüfen",
+"karte": "Port de Cala Ratjada, Mallorca",
+"min": 35,
+"ort": "Cala Ratjada, Moll",
+"titel": "Drei Könige landen am Hafen, dann Umzug",
+"url": "https://ajcapdepera.net/ca/agenda/arribada-dels-reis-mags-dorient-1",
+"von": "2027-01-05"
+},
+{
+"fuer": "erwachsene",
+"id": "manacor-agricola-27",
+"info": "Duo Gomis-Moyà, Uhrzeit offen",
+"karte": "S'Agrícola, Plaça de sa Bassa, Manacor",
+"min": 40,
+"ort": "Manacor, s'Agrícola",
+"pid": "ChIJXxi77ahJlhIRVopBKPXQXkA",
+"titel": "Dreikönigskonzert mit Klavier und Saxofon",
+"url": "https://www.manacornoticias.com/noticia.php?id=42608",
+"von": "2027-01-06"
+},
+{
+"fuer": "alle",
+"id": "arta-foto-santantoni-27",
+"karte": "Na Batlessa, Artà, Mallorca",
+"min": 20,
+"ort": "Artà, Voltes de Na Batlessa",
+"titel": "Eröffnung der Fotoausstellung zu Sant Antoni",
+"url": "https://www.mallorca-majorca.de/sant-antoni-mallorca-2027.php",
+"von": "2027-01-08",
+"zeit": "17:30"
+},
+{
+"bis": "2027-01-10",
+"fuer": "alle",
+"id": "manacor-banda-27",
+"info": "Sa 19:00, So 12:00 und 18:30, Karten 7 € ab 2. Januar",
+"karte": "Auditori de Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Auditori",
+"titel": "Konzert „Músiques de Sant Antoni“",
+"url": "https://teatredemanacor.koobin.cat/index.php?Ev_id=221&action=PU_evento",
+"von": "2027-01-09"
+},
+{
+"fuer": "alle",
+"id": "picafort-campanades",
+"info": "Bis 19:00, mit Vermut am Mittag, DJs und Bingo",
+"karte": "Restaurant Nàutic, Can Picafort",
+"min": 30,
+"ort": "Can Picafort, am Restaurant Nàutic",
+"pid": "ChIJu8ujMw0ylhIRNvsLynlBp0Q",
+"titel": "Süße Glockenschläge, Hüpfburgen und Live-Musik",
+"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
+"von": "2026-12-31",
+"zeit": "11:00"
+},
+{
+"fuer": "familie",
+"id": "vila-campanades",
+"info": "Tüte mit zwölf Süßigkeiten für jedes Kind",
+"karte": "Plaça de la Vila, Santa Margalida, Mallorca",
+"min": 30,
+"ort": "Santa Margalida, Plaça de la Vila",
+"titel": "Kindersilvester mit Zauberer",
+"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
+"von": "2026-12-31",
+"zeit": "11:30"
+},
+{
+"fuer": "erwachsene",
+"id": "vila-tardevieja",
+"karte": "Plaça de la Vila, Santa Margalida, Mallorca",
+"min": 30,
+"ort": "Santa Margalida, Plaça de la Vila",
+"titel": "Nachmittagsparty mit DJs im Festzelt",
+"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
+"von": "2026-12-31",
+"zeit": "16:00"
+},
+{
+"bis": "2027-01-03",
+"fuer": "familie",
+"id": "manacor-piste",
+"info": "10:00–13:00 und 16:00–19:30",
+"karte": "La Salle Manacor",
+"min": 40,
+"ort": "Manacor, La Salle",
+"pid": "ChIJZdX3Q6xJlhIR8HgclEAWRaU",
+"titel": "Große Abenteuerpiste für Kinder bis 12",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-02",
+"zeit": "10:00"
+},
+{
+"fuer": "familie",
+"id": "manacor-zug-0102",
+"info": "Bis 13:00, Fahrkarten in den Läden im Ort",
+"karte": "Rambla del Rei En Jaume, Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, ab Rambla del Rei En Jaume",
+"titel": "Weihnachtszug durch Manacor",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-02",
+"zeit": "10:30"
+},
+{
+"fuer": "erwachsene",
+"id": "portocristo-vermut",
+"info": "Bis 14:00, es spielt SULL",
+"karte": "Passeig de la Sirena, Porto Cristo, Mallorca",
+"min": 40,
+"ort": "Porto Cristo, Passeig de la Sirena",
+"titel": "Weihnachts-Vermut mit Live-Musik",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-02",
+"zeit": "11:00"
+},
+{
+"fuer": "erwachsene",
+"id": "manacor-grandprix",
+"info": "Bis 22:00",
+"karte": "Plaça de Ramon Llull, Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Plaça de Ramon Llull",
+"titel": "Gran Prix de Nadal mit DJs und Parcours",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-02",
+"zeit": "17:00"
+},
+{
+"fuer": "erwachsene",
+"id": "manacor-sinfonie",
+"info": "Ausverkauft",
+"karte": "Auditori de Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Auditori",
+"titel": "Neujahrskonzert der Sinfoniker der Balearen",
+"url": "https://teatredemanacor.koobin.cat/",
+"von": "2027-01-02",
+"zeit": "19:00"
+},
+{
+"fuer": "familie",
+"id": "manacor-carboner",
+"info": "Ab 5 Jahren, Karten 4 €",
+"karte": "Teatre de Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Teatre, Sala de Dalt",
+"titel": "Kindertheater „El Rei Carboner“",
+"url": "https://teatredemanacor.koobin.cat/ca/el-rei-carboner-20270103-1130",
+"von": "2027-01-03",
+"zeit": "11:30"
+},
+{
+"bis": "2027-01-04",
+"fuer": "familie",
+"id": "manacor-zug-0103",
+"info": "Bis 19:30, Fahrkarten in den Läden im Ort",
+"karte": "Plaça des Cós, Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, ab Plaça des Cós",
+"titel": "Weihnachtszug durch Manacor",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-03",
+"zeit": "17:00"
+},
+{
+"fuer": "familie",
+"id": "manacor-musical",
+"info": "Karten 12 €",
+"karte": "Auditori de Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Auditori",
+"titel": "Musiktheater „Museu en-cantat“",
+"url": "https://teatredemanacor.koobin.cat/ca/museu-en-cantat-20270103-1800",
+"von": "2027-01-03",
+"zeit": "18:00"
+},
+{
+"fuer": "familie",
+"id": "manacor-film",
+"info": "Ab 3 Jahren, auf Katalanisch, Karten 4 €",
+"karte": "Teatre de Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Teatre, Sala Major",
+"titel": "Trickfilm „Mumbo Jumbo es fa enorme“",
+"url": "https://teatredemanacor.koobin.cat/ca/mumbo-jumbo-es-fa-enorme-20270104-1800",
+"von": "2027-01-04",
+"zeit": "18:00"
+},
+{
+"fuer": "familie",
+"id": "sonserra-reis",
+"info": "Danach Geschenke in der Kirche",
+"karte": "Club Nàutic Serranova, Son Serra de Marina",
+"min": 25,
+"ort": "Son Serra de Marina, Club Nàutic",
+"pid": "ChIJJdzn-VIwlhIRoPnbBEzH4Ww",
+"titel": "Dreikönigsumzug mit Zug",
+"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
+"von": "2027-01-05",
+"zeit": "19:00"
+},
+{
+"fuer": "familie",
+"id": "vila-reis",
+"info": "Nachmittags Hüpfburgen am Passeig des Pouàs",
+"karte": "Plaça de s'Abeurador, Santa Margalida",
+"min": 30,
+"ort": "Santa Margalida, Plaça s'Abeurador",
+"pid": "ChIJvUwMu08zlhIR3lPT2ZrUoUs",
+"titel": "Dreikönigsumzug",
+"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
+"von": "2027-01-05",
+"zeit": "19:00"
+},
+{
+"fuer": "familie",
+"id": "picafort-reis",
+"info": "Uhrzeit bei der Gemeinde prüfen",
+"karte": "Can Picafort, Mallorca",
+"min": 30,
+"ort": "Can Picafort",
+"titel": "Ankunft der Heiligen Drei Könige",
+"url": "https://okdiario.com/baleares/navidad-compartir-calle-asi-viven-dias-mas-magicos-santa-margalida-can-picafort-son-serra-marina-21451923",
+"von": "2027-01-05"
+},
+{
+"fuer": "familie",
+"id": "portocristo-reis",
+"karte": "Platja de Porto Cristo, Mallorca",
+"min": 40,
+"ort": "Porto Cristo",
+"titel": "Drei Könige landen am Strand",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-05",
+"zeit": "19:00"
+},
+{
+"fuer": "alle",
+"id": "manacor-volley",
+"karte": "Poliesportiu Miquel Àngel Nadal, Manacor",
+"min": 40,
+"ort": "Manacor, Poliesportiu Miquel Àngel Nadal",
+"titel": "Volleyball-Europapokal: Manacor gegen Decospan (Belgien)",
+"url": "https://manacor.org/sites/cilma_manacor/files/2026-11/PROGRAMA%20NADAL%202026%20MANACOR%20ok_0.pdf",
+"von": "2027-01-06",
+"zeit": "18:00"
+},
+{
+"fuer": "familie",
+"id": "colonia-kindertag-27",
+"karte": "Plaça de Sant Pere, Colònia de Sant Pere, Mallorca",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Plaça de Sant Pere",
+"titel": "Kindertag auf dem Dorfplatz",
+"url": "https://arta.cat/vivintArta/agenda.php",
+"von": "2027-01-03",
+"zeit": "10:00"
+},
+{
+"fuer": "familie",
+"id": "pollenca-kinder-26",
+"karte": "Plaça Major, Pollença",
+"min": 60,
+"ort": "Pollença, Plaça Major",
+"titel": "Kindersilvester mit Uapidubí",
+"url": "https://uepmallorca.app/cap-dany-2027-a-la-part-forana-campanades-i-revetles/",
+"von": "2026-12-31",
+"zeit": "11:30"
+},
+{
+"fuer": "erwachsene",
+"id": "pollenca-silvester-26",
+"info": "Bis 6 Uhr morgens",
+"karte": "Plaça Major, Pollença",
+"min": 60,
+"ort": "Pollença, Plaça Major",
+"titel": "Silvesternacht mit The Hawaiians und DJs",
+"url": "https://uepmallorca.app/cap-dany-2027-a-la-part-forana-campanades-i-revetles/",
+"von": "2026-12-31",
+"zeit": "23:30"
+},
+{
+"fuer": "familie",
+"id": "alcudia-kinder-26",
+"info": "Bis 13:00",
+"karte": "Ajuntament d'Alcúdia, Mallorca",
+"min": 45,
+"ort": "Alcúdia, vor dem Rathaus",
+"titel": "Kinderfest zu Silvester",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/31/2779241/nochevieja-mallorca-donde-celebrar-llegada-2027-pueblo-pueblo.html",
+"von": "2026-12-31",
+"zeit": "11:00"
+},
+{
+"fuer": "alle",
+"id": "alcudia-lauf-26",
+"info": "2,5 km um 16:00, 7,5 km um 16:30 (lange Strecke ausgebucht)",
+"karte": "Plaça de Carles V, Alcúdia",
+"min": 45,
+"ort": "Alcúdia, Plaça Carles V",
+"titel": "Silvesterlauf Alcúdia",
+"url": "https://www.mallorca-majorca.de/silvester-mallorca.php",
+"von": "2026-12-31",
+"zeit": "16:00"
+},
+{
+"fuer": "alle",
+"id": "alcudia-silvester-26",
+"karte": "Ajuntament d'Alcúdia, Mallorca",
+"min": 45,
+"ort": "Alcúdia, Rathaus und Passeig de Pere Ventayol",
+"titel": "Glockenschläge vor dem Rathaus, danach Party",
+"url": "https://uepmallorca.app/cap-dany-2027-a-la-part-forana-campanades-i-revetles/",
+"von": "2026-12-31",
+"zeit": "23:45"
+},
+{
+"fuer": "familie",
+"id": "alcudia-reis-27",
+"info": "19:30 Empfang und lebende Krippe an der Porta des Moll",
+"karte": "Port d'Alcúdia, Mallorca",
+"min": 45,
+"ort": "Port d’Alcúdia, danach Altstadt",
+"titel": "Drei Könige kommen mit dem Boot",
+"url": "https://majorca-mallorca.es/events/christmas-in-mallorca-2026/",
+"von": "2027-01-05",
+"zeit": "18:15"
+},
+{
+"fuer": "erwachsene",
+"id": "manacor-lliro-26",
+"info": "Bis 3 Uhr, Eintritt bis Mitternacht frei, danach 12 €",
+"karte": "Can Lliro, Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Can Lliro",
+"titel": "Silvesterparty im Can Lliro",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/31/2779241/nochevieja-mallorca-donde-celebrar-llegada-2027-pueblo-pueblo.html",
+"von": "2026-12-31",
+"zeit": "18:00"
+},
+{
+"fuer": "alle",
+"id": "manacor-markt-27",
+"info": "Bis 20:00, am 19. Dezember wegen des Wetters ausgefallen",
+"karte": "Plaça del Rector Rubí, Manacor, Mallorca",
+"min": 40,
+"ort": "Manacor, Plaça del Rector Rubí",
+"titel": "Weihnachtsmarkt (Nachholtermin)",
+"url": "https://www.manacornoticias.com/noticia.php?id=42613",
+"von": "2027-01-03",
+"zeit": "10:00"
+},
+{
+"fuer": "alle",
+"id": "pollenca-colom-27",
+"info": "Eintritt kostenpflichtig",
+"karte": "Convent de Sant Domingo, Pollença, Mallorca",
+"min": 55,
+"ort": "Pollença, Convent de Sant Domingo",
+"titel": "Konzert von Júlia Colom: „Paradís“",
+"url": "https://uepmallorca.app/pollenca-presenta-la-seva-programacio-cultural-per-a-gener-de-2027/",
+"von": "2027-01-03",
+"zeit": "19:30"
+},
+{
+"fuer": "erwachsene",
+"id": "pollenca-gloses-27",
+"info": "Correbars de gloses, Eintritt frei, letzte Station 22:40",
+"karte": "Sadanar, Pollença, Mallorca",
+"min": 55,
+"ort": "Pollença, Start im Sadanar",
+"titel": "Kneipentour mit gesungenen Stegreifversen",
+"url": "https://uepmallorca.app/pollenca-presenta-la-seva-programacio-cultural-per-a-gener-de-2027/",
+"von": "2027-01-08",
+"zeit": "20:00"
+},
+{
+"fuer": "familie",
+"id": "calaratjada-carters-27",
+"info": "Mit Musikkapelle und Kinderanimation",
+"karte": "Carrer Magallanes, Cala Ratjada, Mallorca",
+"min": 35,
+"ort": "Cala Ratjada, vom Carrer Magallanes zum Hafen",
+"titel": "Umzug der königlichen Postboten",
+"url": "https://ajcapdepera.net/ca/agenda/passacarrers-reial-1",
+"von": "2027-01-05",
+"zeit": "17:00"
+},
+{
+"fuer": "familie",
+"id": "capdepera-reis-27",
+"karte": "Carrer Col·legi, Capdepera, Mallorca",
+"min": 30,
+"ort": "Capdepera, vom Carrer Col·legi zur Kirche",
+"titel": "Dreikönigsumzug mit lebender Krippe",
+"url": "https://ajcapdepera.net/ca/agenda/arribada-dels-reis-capdepera-2",
+"von": "2027-01-05",
+"zeit": "20:30"
+}
+]
+},
+"fluege": {
+"airline": "Eurowings",
+"bremen": {
+"angebote": [
+{
+"airline": "Ryanair",
+"hin": "2027-01-11",
+"preis": 16,
+"quelle": "momondo",
+"url": "https://www.momondo.de/fluege/bremen/palma-de-mallorca",
+"zeit": "18:40–21:15"
+},
+{
+"airline": "Ryanair",
+"hin": "2027-01-18",
+"info": "Direktflug vor dem Buchen prüfen",
+"preis": 59,
+"quelle": "Expedia",
+"rueck": "2027-01-21",
+"url": "https://www.expedia.de/lp/fluge/bre/pmi/bremen-nach-palma-de-mallorca",
+"zeit": ""
+},
+{
+"airline": "Ryanair",
+"hin": "2027-02-01",
+"preis": 74,
+"quelle": "Kayak",
+"rueck": "2027-02-04",
+"url": "https://www.kayak.de/fl%C3%BCge/Bremen-BRE/Palma-de-Mallorca-PMI",
+"zeit": "hin 18:40–21:15, zurück 09:10–11:50"
+},
+{
+"airline": "Ryanair",
+"hin": "2027-02-10",
+"preis": 74,
+"quelle": "momondo",
+"rueck": "2027-02-12",
+"url": "https://www.momondo.de/fluege/bremen/palma-de-mallorca",
+"zeit": "hin 15:30–18:05, zurück 17:15–19:55"
+},
+{
+"airline": "Ryanair",
+"hin": "2027-01-04",
+"preis": 82,
+"quelle": "momondo",
+"rueck": "2027-01-17",
+"url": "https://www.momondo.de/fluege/bremen/palma-de-mallorca",
+"zeit": "hin 18:40–21:15, zurück 11:55–14:35"
+},
+{
+"airline": "Ryanair",
+"hin": "2027-01-04",
+"preis": 111,
+"quelle": "momondo",
+"rueck": "2027-01-14",
+"url": "https://www.momondo.de/fluege/bremen/palma-de-mallorca",
+"zeit": "hin 18:40–21:15, zurück 09:10–11:50"
+},
+{
+"airline": "Mehrere Fluglinien",
+"hin": "2027-02-19",
+"preis": 152,
+"quelle": "momondo",
+"rueck": "2027-02-23",
+"url": "https://www.momondo.de/fluege/bremen/palma-de-mallorca",
+"wochenende": true,
+"zeit": "hin 20:20–22:55, zurück 14:45–17:15"
+}
+],
+"hinweis": "Im Januar fliegt Ryanair montags, donnerstags, samstags und sonntags direkt, freitags nicht. Euer Wunschwochenende geht ab Bremen bis Mitte Februar also nur von Donnerstag oder Samstag an. Ab dem 19. Februar ist bei momondo auch ein Direktflug am Freitagabend gelistet.",
+"stand": "Preise pro Person mit kleinem Handgepäck, gefunden in den letzten Tagen bis 31. Dezember. Für die Zeit bis 3. Januar war kein Preis ab Bremen zu finden.",
+"url": "https://www.ryanair.com/de/de/flights/fluege-von-bremen-nach-mallorca"
+},
+"extra": [
+{
+"airline": "TUI fly",
+"datum": "2027-01-06",
+"info": "Gefunden bei momondo ohne Angabe, wie alt der Preis ist",
+"preis": 44,
+"strecke": "Hannover–Palma",
+"url": "https://www.momondo.de/fluege/hannover/palma-de-mallorca",
+"zeit": "07:05–09:40"
+},
+{
+"airline": "TUI fly",
+"datum": "2027-01-08",
+"info": "Gefunden bei momondo ohne Angabe, wie alt der Preis ist",
+"preis": 43,
+"strecke": "Hannover–Palma",
+"url": "https://www.momondo.de/fluege/hannover/palma-de-mallorca",
+"zeit": "04:50–07:25"
+}
+],
+"freitag": "15:35 ab Hannover, 18:05 an Palma",
+"hin": {
+"2027-01-01": 204.99,
+"2027-01-02": 104.99,
+"2027-01-03": 69.99,
+"2027-01-04": 59.99,
+"2027-01-05": 44.99,
+"2027-01-06": 59.99,
+"2027-01-07": 44.99,
+"2027-01-08": 59.99,
+"2027-01-09": 44.99,
+"2027-01-10": 44.99,
+"2027-01-11": 59.99,
+"2027-01-13": 44.99,
+"2027-01-15": 89.99,
+"2027-01-17": 44.99,
+"2027-01-22": 104.99,
+"2027-01-24": 79.99,
+"2027-01-27": 79.99,
+"2027-01-29": 234.99,
+"2027-01-30": 134.99,
+"2027-01-31": 104.99,
+"2027-02-01": 154.99,
+"2027-02-02": 134.99,
+"2027-02-04": 134.99,
+"2027-02-05": 154.99,
+"2027-02-06": 104.99,
+"2027-02-07": 89.99,
+"2027-02-08": 119.99,
+"2027-02-09": 119.99,
+"2027-02-11": 134.99,
+"2027-02-12": 119.99,
+"2027-02-13": 89.99,
+"2027-02-14": 79.99,
+"2027-02-15": 134.99,
+"2027-02-16": 174.99,
+"2027-02-18": 119.99,
+"2027-02-19": 119.99,
+"2027-02-20": 104.99,
+"2027-02-21": 89.99,
+"2027-02-22": 134.99,
+"2027-02-23": 154.99,
+"2027-02-25": 134.99,
+"2027-02-26": 119.99,
+"2027-02-27": 104.99,
+"2027-02-28": 89.99,
+"2027-03-01": 134.99,
+"2027-03-02": 104.99,
+"2027-03-03": 134.99,
+"2027-03-04": 104.99,
+"2027-03-05": 134.99,
+"2027-03-06": 104.99,
+"2027-03-07": 104.99,
+"2027-03-08": 134.99,
+"2027-03-09": 119.99,
+"2027-03-10": 154.99,
+"2027-03-11": 134.99,
+"2027-03-12": 154.99,
+"2027-03-13": 154.99,
+"2027-03-14": 154.99
+},
+"rueck": {
+"2027-01-01": 134.99,
+"2027-01-02": 324.99,
+"2027-01-03": 234.99,
+"2027-01-04": 204.99,
+"2027-01-05": 154.99,
+"2027-01-06": 174.99,
+"2027-01-07": 204.99,
+"2027-01-08": 204.99,
+"2027-01-09": 234.99,
+"2027-01-10": 204.99,
+"2027-01-11": 204.99,
+"2027-01-13": 174.99,
+"2027-01-15": 174.99,
+"2027-01-17": 234.99,
+"2027-01-22": 154.99,
+"2027-01-24": 174.99,
+"2027-01-27": 79.99,
+"2027-01-29": 89.99,
+"2027-01-30": 104.99,
+"2027-01-31": 119.99,
+"2027-02-01": 89.99,
+"2027-02-02": 174.99,
+"2027-02-04": 134.99,
+"2027-02-05": 89.99,
+"2027-02-06": 104.99,
+"2027-02-07": 134.99,
+"2027-02-08": 89.99,
+"2027-02-09": 89.99,
+"2027-02-11": 89.99,
+"2027-02-12": 119.99,
+"2027-02-13": 154.99,
+"2027-02-14": 174.99,
+"2027-02-15": 154.99,
+"2027-02-16": 89.99,
+"2027-02-18": 104.99,
+"2027-02-19": 119.99,
+"2027-02-20": 134.99,
+"2027-02-21": 104.99,
+"2027-02-22": 134.99,
+"2027-02-23": 89.99,
+"2027-02-25": 104.99,
+"2027-02-26": 104.99,
+"2027-02-27": 134.99,
+"2027-02-28": 89.99,
+"2027-03-01": 104.99,
+"2027-03-02": 89.99,
+"2027-03-03": 89.99,
+"2027-03-04": 104.99,
+"2027-03-05": 104.99,
+"2027-03-06": 134.99,
+"2027-03-07": 119.99,
+"2027-03-08": 104.99,
+"2027-03-09": 79.99,
+"2027-03-10": 89.99,
+"2027-03-11": 134.99,
+"2027-03-12": 134.99,
+"2027-03-13": 154.99,
+"2027-03-14": 134.99
+},
+"sonntag": "zuletzt 19:25 ab Palma, 21:55 an Hannover, bitte beim Buchen prüfen",
+"stand": "Abruf 31. Dezember 2026, morgens",
+"urlHin": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/DE/HAJ/nach/ES/PMI.html",
+"urlRueck": "https://www.eurowings.com/de/buchen/angebote/fluege-ab/ES/PMI/nach/DE/HAJ.html"
+},
+"highlights": {
+"items": [
+{
+"anzeige": "5. Januar",
+"id": "reis",
+"info": "Umzüge mit Wagen und Bonbons, für Kinder der schönste Abend des Winters.",
+"karte": "Colònia de Sant Pere, Mallorca",
+"nah": true,
+"ort": "Colònia, Artà und fast alle Orte ringsum",
+"status": "fest",
+"tipp": "Am 6. Januar ist Feiertag, die meisten Geschäfte sind zu.",
+"titel": "Heilige Drei Könige",
+"url": "https://euroweeklynews.com/regional-news/mallorca/three-kings-parades-in-mallorca-2027-where-and-when-to-see-the-island-s-most-magical-.html",
+"von": "2027-01-05"
+},
+{
+"anzeige": "16.–17. Januar",
+"bis": "2027-01-17",
+"id": "santantoni",
+"info": "Das größte Fest von Artà: Teufel ziehen durch den Ort, abends brennen die Feuer, am Sonntag Umzug und Tiersegnung.",
+"karte": "Artà, Mallorca",
+"ort": "Artà",
+"status": "fest",
+"tipp": "Montag, der 18., ist in Artà und Colònia örtlicher Feiertag. Früh parken, der Ort ist voll.",
+"titel": "Sant Antoni in Artà",
+"url": "https://www.palmaweekly.com/sant-antoni-mallorca/",
+"von": "2027-01-16"
+},
+{
+"anzeige": "25.–29. März",
+"bis": "2027-03-29",
+"id": "ostern",
+"info": "Abendliche Prozessionen von Gründonnerstag bis Ostern, dazu mildes Wanderwetter.",
+"karte": "Santuari de Sant Salvador, Artà, Mallorca",
+"ort": "Artà und Umgebung",
+"status": "fest",
+"tipp": "Gründonnerstag und Karfreitag sind die stärksten Tage.",
+"titel": "Karwoche und Ostern",
+"url": "https://www.mallorcaexperten.de/feiertage/",
+"von": "2027-03-25"
+},
+{
+"anzeige": "14.–16. Mai",
+"bis": "2027-05-16",
+"id": "medieval",
+"info": "Drei Tage Handwerk, Gaukler, Musik und Theater unterhalb der Burg. Ideal mit Kindern.",
+"karte": "Castell de Capdepera, Mallorca",
+"ort": "Capdepera, Burg und Altstadt",
+"status": "erwartet",
+"tipp": "Findet jedes Jahr am dritten Maiwochenende statt.",
+"titel": "Mittelaltermarkt Capdepera",
+"url": "https://elpuebloenfiestas.com/ferias-medievales/",
+"von": "2027-05-14"
+},
+{
+"anzeige": "Ende Juni bis Anfang Juli",
+"bis": "2027-07-04",
+"id": "santpere",
+"info": "Dorffest am Meer mit Konzerten, Rocknacht, Sardinenessen, Bootsprozession und Feuerwerk. 2026 lief es vom 26. Juni bis 5. Juli.",
+"karte": "Plaça de Sant Pere, Colònia de Sant Pere, Mallorca",
+"nah": true,
+"ort": "Colònia de Sant Pere",
+"status": "erwartet",
+"tipp": "Der Kerntag ist sicher der 29. Juni. Das Programm erschien 2026 eine Woche vorher.",
+"titel": "Festes de Sant Pere mit Rocknacht",
+"url": "https://arta.cat/vivintArta/noticia.php?id=3498",
+"von": "2027-06-25"
+},
+{
+"anzeige": "Anfang Juli?",
+"id": "raim",
+"info": "Rund 15 Weingüter, Essen und Live-Musik am Meer, auch Conde de Suyrot und Na Franca aus Artà waren dabei. 2026 fand es am 4. Juli statt.",
+"karte": "Passeig de la Mar, Colònia de Sant Pere, Mallorca",
+"nah": true,
+"ort": "2026 an der Promenade von Colònia de Sant Pere",
+"status": "offen",
+"tipp": "Das Fest wandert durch die Orte. Ob es 2027 wieder nach Colònia kommt, ist offen.",
+"titel": "Raïm Wine Fest",
+"url": "https://www.artsmallorca.com/es/evento/raim-wine-fest-2026",
+"von": "2027-07-03"
+},
+{
+"anzeige": "Sommer, mittwochs",
+"id": "jazz",
+"info": "Wein, Tapas und Live-Musik zum Sonnenuntergang. Die Website nennt mittwochs 19:30 Uhr, aber keine Termine für 2027.",
+"karte": "Bodega Conde de Suyrot, Colònia de Sant Pere",
+"nah": true,
+"ort": "Conde de Suyrot, Carretera de Betlem km 6",
+"pid": "ChIJ9USfp_U6lhIRnzK4h3_xJ5g",
+"status": "offen",
+"tipp": "Vor der Reise anrufen: +34 711 01 40 24.",
+"titel": "Jazz Sunsets beim Winzer",
+"url": "https://condedesuyrot.com/en/winery-events/",
+"von": "2027-07-07"
+},
+{
+"anzeige": "Anfang August",
+"bis": "2027-08-07",
+"id": "santsalvador",
+"info": "Das Sommerfest von Artà mit Konzerten, Tänzen und Verbenas rund um den 6. August.",
+"karte": "Artà, Mallorca",
+"ort": "Artà",
+"status": "erwartet",
+"tipp": "Gut mit den Sommerferien zu verbinden.",
+"titel": "Festes de Sant Salvador",
+"von": "2027-08-01"
+},
+{
+"anzeige": "um den 24. August",
+"id": "bartomeu",
+"info": "Sommerfest mit Musik und dem Seifenkistenrennen der Carretons.",
+"karte": "Capdepera, Mallorca",
+"ort": "Capdepera",
+"status": "erwartet",
+"titel": "Festes de Sant Bartomeu",
+"url": "https://www.mallorca.com/de/events/feste",
+"von": "2027-08-24"
+},
+{
+"anzeige": "5. September",
+"id": "beata",
+"info": "Eine der ältesten Prozessionen der Insel, mit Teufeln, die Tonkrüge zerschlagen.",
+"karte": "Santa Margalida, Mallorca",
+"ort": "Santa Margalida",
+"status": "erwartet",
+"tipp": "Üblicherweise am ersten Sonntag im September.",
+"titel": "Processó de la Beata",
+"von": "2027-09-05"
+},
+{
+"anzeige": "Mitte September",
+"id": "fira-arta",
+"info": "Großer Markttag mit Handwerk, Tieren und regionalen Produkten.",
+"karte": "Artà, Mallorca",
+"ort": "Artà",
+"status": "erwartet",
+"tipp": "Üblicherweise am zweiten Sonntag im September.",
+"titel": "Fira d'Artà",
+"von": "2027-09-12"
+},
+{
+"anzeige": "Mitte August",
+"bis": "2027-08-15",
+"id": "mareagost",
+"info": "Sommerfest am Strand mit Konzerten, Flower-Power-Umzug, Kinderprogramm und Feuerwerk.",
+"karte": "Can Picafort, Mallorca",
+"ort": "Can Picafort",
+"status": "erwartet",
+"tipp": "Höhepunkt ist jedes Jahr rund um den 15. August.",
+"titel": "Festes de la Mare de Déu d'Agost",
+"url": "https://canpicafort.es/de/was-zu-tun/messen-festivals-und-maerkte/",
+"von": "2027-08-13"
+},
+{
+"anzeige": "17. Januar",
+"id": "pi",
+"info": "Ein eingeseifter Kiefernstamm wird auf der Plaça Vella aufgerichtet, dann versuchen junge Leute hinaufzuklettern.",
+"karte": "Plaça Major, Pollença",
+"ort": "Pollença",
+"status": "erwartet",
+"tipp": "Liegt am selben Wochenende wie Sant Antoni in Artà. Samstag Artà, Sonntag Pollença geht gut.",
+"titel": "Pi de Sant Antoni",
+"url": "https://fiestasbaleares.com/blog/fiestas-de-sant-antoni-en-mallorca/",
+"von": "2027-01-17"
+},
+{
+"anzeige": "26. März",
+"id": "davallament",
+"info": "Stille Kreuzabnahme, danach zieht die Prozession im Fackelschein die 365 Stufen hinunter.",
+"karte": "El Calvari, Pollença",
+"ort": "Pollença, Kalvarienberg",
+"status": "fest",
+"tipp": "Das eindrucksvollste Osterereignis im Norden.",
+"titel": "Davallament am Karfreitag",
+"url": "https://die-inselzeitung.com/veranstaltungen/veranstaltungskalender-mallorca-2027-die-wichtigsten-feste-events-und-highlights-des-jahres",
+"von": "2027-03-26"
+},
+{
+"anzeige": "April",
+"id": "sipia",
+"info": "Tintenfischmesse am Hafen mit Probierständen der Restaurants.",
+"karte": "Port d'Alcúdia, Mallorca",
+"ort": "Port d’Alcúdia",
+"status": "offen",
+"titel": "Fira de la Sípia",
+"url": "https://die-inselzeitung.com/veranstaltungen/veranstaltungskalender-mallorca-2027-die-wichtigsten-feste-events-und-highlights-des-jahres",
+"von": "2027-04-01"
+},
+{
+"anzeige": "2. Juli",
+"id": "victoria-wallfahrt",
+"info": "Fest an der Einsiedelei über dem Meer. Datum aus eurem Reiseführer (S. 76).",
+"karte": "Ermita de la Victòria, Alcúdia",
+"ort": "Alcúdia",
+"status": "erwartet",
+"titel": "Wallfahrt zur Ermita de la Victòria",
+"von": "2027-07-02"
+},
+{
+"anzeige": "24.–25. Juli",
+"bis": "2027-07-25",
+"id": "santjaume",
+"info": "Stadtfest zu Ehren des Schutzpatrons mit Konzerten, Hauptabend rund um den 25. Juli.",
+"karte": "Alcúdia, Mallorca",
+"ort": "Alcúdia",
+"status": "erwartet",
+"titel": "Festes de Sant Jaume",
+"url": "https://www.seemallorca.com/alcudia/events/main",
+"von": "2027-07-24"
+},
+{
+"anzeige": "2. August",
+"id": "moros",
+"info": "Das ganze Dorf spielt die Schlacht gegen die Piraten von 1550 nach, laut und mitreißend.",
+"karte": "Plaça Major, Pollença",
+"ort": "Pollença",
+"status": "erwartet",
+"tipp": "Früh anreisen, die Zufahrten sind am Nachmittag dicht.",
+"titel": "Moros i Cristians",
+"url": "https://die-inselzeitung.com/veranstaltungen/veranstaltungskalender-mallorca-2027-die-wichtigsten-feste-events-und-highlights-des-jahres",
+"von": "2027-08-02"
+},
+{
+"anzeige": "Sommer",
+"id": "festivalpollenca",
+"info": "Klassik und Kammermusik mit großen Namen im Klosterhof, vielleicht das Musikfest für euch zwei.",
+"karte": "Claustre de Sant Domingo, Pollença",
+"ort": "Pollença, Kreuzgang Sant Domingo",
+"status": "offen",
+"tipp": "Karten gibt es über festivalpollenca.org, sobald das Programm steht.",
+"titel": "Festival de Pollença",
+"von": "2027-08-01"
+},
+{
+"anzeige": "Anfang Oktober",
+"bis": "2027-10-03",
+"id": "fira-alcudia",
+"info": "Herbstmesse in der Altstadt mit Handwerk, Essen und Musik. 2026 begann sie am 2. Oktober.",
+"karte": "Alcúdia, Mallorca",
+"ort": "Alcúdia",
+"status": "erwartet",
+"titel": "Fira d’Alcúdia",
+"url": "https://www.mallorca.com/de/events/feste",
+"von": "2027-10-01"
+},
+{
+"anzeige": "6. oder 7. Februar",
+"bis": "2027-02-07",
+"id": "ametler",
+"info": "Mandelgebäck, Handwerk und Tänze auf einem alten Landgut, die blühenden Bäume auf dem Weg sind das eigentliche Fest.",
+"karte": "Ses Cases de Ca s'Hereu, Son Servera",
+"ort": "Son Servera, Finca Ca s’Hereu",
+"status": "erwartet",
+"tipp": "Die Quellen nennen Samstag oder Sonntag. Vor der Buchung bei der Gemeinde nachsehen.",
+"titel": "Mandelblütenfest Fira de la Flor d’Ametler",
+"url": "https://www.palmaweekly.com/almond-blossom-mallorca/",
+"von": "2027-02-06"
+}
+]
+},
+"maerkte": {
+"items": [
+{
+"karte": "Wochenmarkt, Manacor, Mallorca",
+"ort": "Manacor",
+"wochentag": 1
+},
+{
+"karte": "Wochenmarkt, Artà, Mallorca",
+"ort": "Artà",
+"wochentag": 2
+},
+{
+"karte": "Wochenmarkt, Santa Margalida, Mallorca",
+"ort": "Santa Margalida",
+"wochentag": 2
+},
+{
+"ausser": [
+"2027-01-06"
+],
+"karte": "Wochenmarkt, Capdepera, Mallorca",
+"ort": "Capdepera",
+"wochentag": 3
+},
+{
+"karte": "Wochenmarkt, Cala Ratjada, Mallorca",
+"ort": "Cala Ratjada",
+"wochentag": 6
+},
+{
+"ausser": [
+"2027-01-01"
+],
+"karte": "Wochenmarkt, Can Picafort, Mallorca",
+"ort": "Can Picafort (je nach Saison)",
+"wochentag": 5
+},
+{
+"karte": "Wochenmarkt, Alcúdia, Mallorca",
+"ort": "Alcúdia",
+"wochentag": 2
+},
+{
+"karte": "Wochenmarkt, Alcúdia, Mallorca",
+"ort": "Alcúdia",
+"wochentag": 0
+},
+{
+"karte": "Wochenmarkt, Pollença, Mallorca",
+"ort": "Pollença",
+"wochentag": 0
+},
+{
+"ausser": [
+"2027-01-06"
+],
+"karte": "Wochenmarkt, Port de Pollença, Mallorca",
+"ort": "Port de Pollença",
+"wochentag": 3
+}
+]
+},
+"meta": {
+"aktualisiert": "2026-12-31T05:47:00+01:00"
+},
+"news": {
+"items": [
+{
+"datum": "2026-12-30",
+"info": "Zwischen Palma und Manacor fahren acht Nachtzüge, am Neujahrstag kommen zwölf weitere Züge dazu.",
+"quelle": "Manacor Noticias",
+"titel": "Extrazüge in der Silvesternacht",
+"url": "https://www.manacornoticias.com/noticia.php?id=42615"
+},
+{
+"datum": "2026-12-28",
+"info": "Der erste Abschnitt des Umbaus ist abgeschlossen, dazu gehört ein neuer Bereich zum Essen und Trinken.",
+"quelle": "Gemeinde Manacor",
+"titel": "Plaça de ses Verdures in Manacor teilweise fertig",
+"url": "https://manacor.org/ca/noticies/manacor-completa-la-primera-fase-de-remodelacio-de-la-placa-de-ses-verdures-i-incorpora-un"
+},
+{
+"datum": "2026-12-27",
+"info": "Die Zeitung berichtet von zurückgelassenen Booten und Wassersportgerät am Ufer.",
+"quelle": "Ultima Hora",
+"titel": "Mehr als 50 verlassene Boote an der Küste von Betlem",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/27/2777091/mas-embarcaciones-elementos-nauticos-abandonados-litoral-betlem.html"
+},
+{
+"datum": "2026-12-23",
+"info": "Die Gemeinde Capdepera will das Gebäude kaufen.",
+"quelle": "Ultima Hora",
+"titel": "Ca ses Monges in Cala Ratjada soll öffentlich werden",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/23/2775403/ajuntament-preve-comprar-edificio-ses-monges-cala-rajada.html"
+},
+{
+"datum": "2026-12-19",
+"info": "Am 30. Januar findet dort die zentrale Veranstaltung der Encesa statt.",
+"quelle": "Ultima Hora",
+"titel": "Lichteraktion für Menschenrechte auf der Burg von Capdepera",
+"url": "https://www.ultimahora.es/noticias/part-forana/2026/12/19/2773451/castillo-capdepera-acogera-acto-central-encesa-por-derechos-humanos.html"
+},
+{
+"datum": "2026-12-15",
+"info": "Die Gemeinde bittet Eigentümer, 51 abgestellte Gegenstände freiwillig zu entfernen.",
+"quelle": "Gemeinde Artà",
+"titel": "Cala Mata und Cala Fonda sollen geräumt werden",
+"url": "https://arta.cat/vivintArta/noticia.php?id=3595"
+}
+]
+},
+"wetter": {
+"items": [
+{
+"boe": 40,
+"datum": "2026-12-31",
+"lage": "heiter",
+"max": 17,
+"min": 9,
+"regen": 5
+},
+{
+"boe": 35,
+"datum": "2027-01-01",
+"lage": "heiter",
+"max": 17,
+"min": 7,
+"regen": 5
+},
+{
+"boe": 65,
+"datum": "2027-01-02",
+"lage": "Regen",
+"max": 18,
+"min": 10,
+"regen": 75
+},
+{
+"boe": 55,
+"datum": "2027-01-03",
+"lage": "Regen",
+"max": 16,
+"min": 6,
+"regen": 95
+},
+{
+"boe": 55,
+"datum": "2027-01-04",
+"lage": "Regen",
+"max": 15,
+"min": 6,
+"regen": 65
+},
+{
+"boe": 70,
+"datum": "2027-01-05",
+"lage": "wolkig",
+"max": 18,
+"min": 4,
+"regen": 10
+},
+{
+"boe": 38,
+"datum": "2027-01-06",
+"lage": "wolkig",
+"max": 17,
+"min": 7,
+"regen": 25
+}
+]
+}
+}
