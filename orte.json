@@ -1,0 +1,135 @@
+{
+ "orte": [
+  {
+   "gruppe": "Markttage",
+   "titel": "Dienstag: Artà",
+   "ort": "8–13 Uhr, Plaça del Conqueridor",
+   "karte": "Mercat d'Artà",
+   "pid": "ChIJD5KiOhs8lhIRYcUnafdg48I"
+  },
+  {
+   "gruppe": "Markttage",
+   "titel": "Dienstag und Sonntag: Alcúdia",
+   "ort": "etwa 9–13:30 Uhr, Altstadt",
+   "karte": "Mercat d'Alcúdia, Alcúdia",
+   "info": "Der größte Markt der Gegend, früh kommen wegen der Parkplätze."
+  },
+  {
+   "gruppe": "Markttage",
+   "titel": "Mittwoch: Capdepera",
+   "ort": "8–13 Uhr, Plaça de l’Orient",
+   "karte": "Plaça de l'Orient, Capdepera"
+  },
+  {
+   "gruppe": "Markttage",
+   "titel": "Freitag: Can Picafort",
+   "ort": "8–14 Uhr",
+   "karte": "Wochenmarkt, Can Picafort",
+   "info": "Im Winter vorher nachsehen, ob er stattfindet."
+  },
+  {
+   "gruppe": "Markttage",
+   "titel": "Samstag: Colònia de Sant Pere",
+   "ort": "vormittags, Dorfplatz an der Kirche",
+   "karte": "Plaça de Sant Pere, Colònia de Sant Pere, Mallorca",
+   "info": "Klein und gemütlich, Obst, Gemüse und Mallorquinisches."
+  },
+  {
+   "gruppe": "Markttage",
+   "titel": "Samstag: Cala Ratjada",
+   "ort": "8–14 Uhr, rund um den Carrer Castellet",
+   "karte": "Carrer des Castellet, Cala Rajada"
+  },
+  {
+   "gruppe": "Einkaufen",
+   "titel": "Lidl Can Picafort",
+   "ort": "Can Picafort, Straße Artà–Alcúdia",
+   "karte": "Lidl, Ctra. Artà-Alcúdia, Can Picafort",
+   "pid": "ChIJHS-Qk8szlhIRDyMEKDTeOQY"
+  },
+  {
+   "gruppe": "Einkaufen",
+   "titel": "Aldi Can Picafort",
+   "ort": "Can Picafort, Carrer Ran de Mar",
+   "karte": "ALDI, Can Picafort",
+   "pid": "ChIJyRlPBSAzlhIRQ__dFm_WZLE"
+  },
+  {
+   "gruppe": "Einkaufen",
+   "titel": "Aldi Manacor",
+   "ort": "Manacor, Via Palma km 47",
+   "karte": "Aldi, Via Palma, Manacor",
+   "pid": "ChIJtXGkBpxJlhIRI-hPMcndXVo"
+  },
+  {
+   "gruppe": "Einkaufen",
+   "titel": "China-Laden Home Shopping",
+   "ort": "Manacor, gleich neben dem Aldi",
+   "karte": "Home shopping, Manacor",
+   "pid": "ChIJw7Co2wpJlhIResatZml3vUs",
+   "info": "Haushalt, Deko und fast alles andere, im selben Gewerbegebiet."
+  },
+  {
+   "gruppe": "Essen",
+   "titel": "Ponderosa Beach",
+   "ort": "Can Picafort, Casetes des Capellans",
+   "karte": "Ponderosa Beach, Can Picafort",
+   "pid": "ChIJH_mAoXgylhIRllRWrtelaWQ",
+   "info": "Direkt am Strand, am besten reservieren: +34 971 18 41 18."
+  },
+  {
+   "gruppe": "Palma und Umgebung",
+   "titel": "Mallorca Fashion Outlet",
+   "ort": "Marratxí, Autobahn Ma-13, Ausfahrt 8",
+   "karte": "Mallorca Fashion Outlet",
+   "pid": "ChIJq6qqPyTrlxIRj-hzaFXB1x0",
+   "info": "Outlet Center mit Kino und Restaurants, liegt auf dem Weg nach Palma."
+  },
+  {
+   "gruppe": "Palma und Umgebung",
+   "titel": "FAN Mallorca Shopping",
+   "ort": "Palma, nahe dem Flughafen",
+   "karte": "FAN Mallorca Shopping, Palma",
+   "pid": "ChIJM9VL6A2UlxIR7zGkxsJ9y00",
+   "info": "Großes Einkaufszentrum mit Supermarkt."
+  },
+  {
+   "gruppe": "Palma und Umgebung",
+   "titel": "Markthalle Mercat de l’Olivar",
+   "ort": "Palma, Plaça de l’Olivar",
+   "karte": "Mercat de l'Olivar, Palma",
+   "pid": "ChIJmVAzalGSlxIR1Wd_NlfrjiE",
+   "info": "Fisch, Tapas und Obst unter einem Dach, am besten vormittags."
+  }
+ ],
+ "muell": {
+  "zeit": "",
+  "plan": null,
+  "hinweise": [
+   {
+    "titel": "Welcher Müll an welchem Tag?",
+    "zeilen": [
+     "Papier, Glas, Verpackungen, Biomüll und Restmüll werden getrennt an der Haustür abgeholt. In Betlem gelten dieselben Tage wie in Artà.",
+     "Den Wochenplan zeigt die Gemeinde hier als Bild. Er wird in dieser App noch ergänzt."
+    ],
+    "url": "https://arta.cat/vivintArta/article.php?idcat=3&idsubcat=34&idart=176",
+    "linktext": "Wochenplan der Gemeinde öffnen"
+   },
+   {
+    "titel": "Selbst wegbringen: Sammelstelle in Colònia",
+    "zeilen": [
+     "Oktober bis Mai: Montag bis Samstag 8–13 und 15–18 Uhr, Feiertage 9–14 Uhr, sonntags zu.",
+     "Juni bis September: täglich 8–20 Uhr, Feiertage 9–14 Uhr."
+    ],
+    "url": "https://www.arta.cat/vivintArta/article.php?idcat=3&idsubcat=34&idart=178",
+    "linktext": "Angaben der Gemeinde"
+   },
+   {
+    "titel": "Sperrmüll und Grünschnitt",
+    "zeilen": [
+     "Einmal im Monat nach Anmeldung, höchstens 4 Teile und 4 Säcke je Haus. Telefon: +34 971 58 92 97."
+    ]
+   }
+  ]
+ }
+}
