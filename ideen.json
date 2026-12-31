@@ -1,0 +1,1339 @@
+{
+"items": [
+{
+"fuer": "alle",
+"id": "calo",
+"info": "Winziger Naturhafen unter Kiefern, nur zu Fuß oder per Boot erreichbar. Knapp zwei Stunden hin und zurück, flach, unterwegs ruhige Badestellen.",
+"karte": "Es Caló, Betlem, Artà, Mallorca",
+"kat": "Wandern",
+"nah": true,
+"ort": "Betlem",
+"pid": "ChIJ-eKarq4klhIRsL82yzX7YJo",
+"region": "Betlem und Artà",
+"seite": "gelber Führer S. 344–345",
+"titel": "Küstenweg von Betlem zum Caló",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "ermita",
+"info": "Ab dem Parkplatz kurz vor Betlem drei Kilometer und knapp 300 Höhenmeter hinauf, rund eine Stunde. Unterwegs nach wilden Ziegen Ausschau halten, oben Quelle mit Lourdes-Grotte, Zypressenallee und der Mirador hinter der Kirche. Mit dem Auto geht es ab Artà.",
+"karte": "Ermita de Betlem, Artà, Mallorca",
+"kat": "Wandern",
+"nah": true,
+"ort": "Betlem",
+"pid": "ChIJe2h3Sw47lhIRpg50SSuoLXA",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 81, gelber Führer S. 343–345, Tippbuch S. 108",
+"titel": "Ermita de Betlem mit Quelle und Aussicht",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "erwachsene",
+"id": "suyrot",
+"info": "Führung mit Verkostung. Vorher anmelden: +34 711 01 40 24.",
+"karte": "Bodega Conde de Suyrot, Colònia de Sant Pere",
+"kat": "Essen",
+"min": 5,
+"nah": true,
+"ort": "Carretera de Betlem, km 6",
+"pid": "ChIJ9USfp_U6lhIRnzK4h3_xJ5g",
+"region": "Betlem und Artà",
+"seite": "Tippbuch",
+"titel": "Weinprobe bei Conde de Suyrot",
+"url": "https://condedesuyrot.com/de/weinprobe-auf-mallorca/",
+"wetter": [
+"gut",
+"nass",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "dolmen",
+"info": "Mehrere tausend Jahre alte Grabkammer, erst 1995 entdeckt. Ein kurzer Spaziergang ab Betlem.",
+"karte": "Dolmen de s'Aigua Dolça, Artà",
+"kat": "Kultur",
+"min": 5,
+"nah": true,
+"ort": "Küstenweg zwischen Colònia und Betlem",
+"pid": "ChIJFxB8IgA7lhIRLtX-rlU56pA",
+"region": "Betlem und Artà",
+"seite": "Tippbuch S. 109",
+"titel": "Dolmen von s’Aigua Dolça",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "strandcolonia",
+"info": "Für den kurzen Sprung ins Meer, etwa nach der Wanderung zur Ermita.",
+"karte": "Platja de Colònia de Sant Pere, Mallorca",
+"kat": "Strand",
+"min": 5,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"nah": true,
+"ort": "Colònia de Sant Pere",
+"region": "Betlem und Artà",
+"seite": "gelber Führer S. 345",
+"titel": "Kleine Buchten zwischen Colònia und Betlem",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "hafen",
+"info": "Bootshafen, Spazierweg und Kaffee mit Blick auf die Bucht.",
+"karte": "Club Nàutic Colònia de Sant Pere, Mallorca",
+"kat": "Ausflug",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere",
+"region": "Betlem und Artà",
+"titel": "Hafen und Promenade von Colònia",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "boot",
+"info": "In der Saison ein bis zwei Tage vorher buchen und Wind prüfen.",
+"karte": "Bootsverleih, Can Picafort, Mallorca",
+"kat": "Wasser",
+"min": 10,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"nah": true,
+"ort": "Colònia de Sant Pere oder Can Picafort",
+"region": "Betlem und Artà",
+"titel": "Boot mieten in der Bucht",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "sonnenuntergang",
+"info": "Die Kinder klettern auf die alten steinernen Fischbecken, ihr schaut zu, wie die Sonne hinter der Tramuntana verschwindet.",
+"karte": "Passeig de la Mar, Colònia de Sant Pere, Mallorca",
+"kat": "Ausflug",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Promenade",
+"region": "Betlem und Artà",
+"seite": "Tippbuch S. 109",
+"titel": "Sonnenuntergang und Vivers in Colònia",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "saxarxa",
+"info": "Terrasse direkt am Meer mit umstrickten Bäumen, am schönsten zum Sonnenuntergang. Im Winter vorher anrufen: +34 971 58 92 51.",
+"karte": "Sa Xarxa, Colònia de Sant Pere, Mallorca",
+"kat": "Essen",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Passeig de la Mar",
+"pid": "ChIJgTjXWo06lhIRBdZay4TPkWE",
+"region": "Betlem und Artà",
+"seite": "gelber Führer S. 345, Tippbuch",
+"titel": "Fisch bei Sa Xarxa",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "esvivers",
+"info": "Italienische Küche mit Meerblick, unkompliziert mit Kindern: +34 971 58 94 78.",
+"karte": "Es Vivers, Colònia de Sant Pere, Mallorca",
+"kat": "Essen",
+"min": 10,
+"nah": true,
+"ort": "Colònia de Sant Pere, Carrer del Mar 25",
+"pid": "ChIJz-eHp_I6lhIR2hA8J35PV1U",
+"region": "Betlem und Artà",
+"seite": "Tippbuch",
+"titel": "Pizza und Pasta bei Es Vivers",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "dones",
+"info": "Skulpturengarten zu Ehren mallorquinischer Frauen. Besucher berichten bei Google von verschlossenem Tor und Verfall, also nur nach Anruf: +34 672 11 31 43.",
+"karte": "Jardí de les Dones, Artà",
+"kat": "Kultur",
+"min": 20,
+"ort": "Finca Ca Na Nofreta, Ma-12 zwischen Artà und Can Picafort",
+"pid": "ChIJIQFG6Fk5lhIRk-05Gw6wUnI",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 81",
+"titel": "Garten der Frauen (Jardí de les Dones)",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "salvador",
+"info": "180 Stufen zwischen Zypressen hinauf zur Wallfahrtskirche. Drinnen die beiden großen Historienbilder suchen, danach auf der Mauer rundherum gehen.",
+"karte": "Santuari de Sant Salvador, Artà, Mallorca",
+"kat": "Kultur",
+"min": 20,
+"ort": "Artà",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 82–83, gelber Führer S. 340, Tippbuch S. 115",
+"titel": "Sant Salvador und Burgmauer in Artà",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "carrermajor",
+"info": "Fußgängerzone mit kleinen Läden für Kunsthandwerk. Am schönsten dienstags mit dem Wochenmarkt; auf geflochtene Körbe aus Zwergpalme achten.",
+"karte": "Carrer Major, Artà, Mallorca",
+"kat": "Ausflug",
+"min": 20,
+"ort": "Artà",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 81, 84",
+"titel": "Bummel durch den Carrer Major",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "paisses",
+"info": "Bronzezeitliches Dorf mit mächtigem Steintor im Wald. Dort wurden wegen Käferbefalls Bäume gefällt, Öffnungszeiten vorher prüfen.",
+"karte": "Ses Païsses, Artà, Mallorca",
+"kat": "Kultur",
+"min": 20,
+"ort": "Artà",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 80, gelber Führer S. 341, Tippbuch",
+"titel": "Talayot-Siedlung Ses Païsses",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "viaverde",
+"info": "Fast eben auf der alten Bahntrasse, mit Tunneln und Picknickplätzen. Bis Sant Llorenç rund anderthalb Stunden je Strecke, mit kleinen Kindern nur bis Son Servera. Räder gibt es am Bahnhof.",
+"karte": "Estació de tren d'Artà, Mallorca",
+"kat": "Sport",
+"min": 20,
+"ort": "Start am alten Bahnhof von Artà",
+"pid": "ChIJ0wtf8Es9lhIRpCFGEja9vAI",
+"region": "Betlem und Artà",
+"seite": "Tippbuch S. 120",
+"titel": "Radtour auf der Via Verde",
+"url": "https://viasverdes.com/en/itineraries/manacor-arta/datos-practicos.asp",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "kamandalu",
+"info": "Werkstatt einer Korbflechterin, die man bei der Arbeit sieht. Schönes Mitbringsel aus Zwergpalme: +34 654 96 10 08.",
+"karte": "Espai Kamàndalu, Artà, Mallorca",
+"kat": "Kultur",
+"min": 20,
+"ort": "Artà, Carrer Sanxo de la Jordana 5",
+"pid": "ChIJPefNsK49lhIROevYExzE4gY",
+"region": "Betlem und Artà",
+"seite": "Tippbuch S. 121–122",
+"titel": "Korbflechten im Espai Kamàndalu",
+"wetter": [
+"nass",
+"wind"
+]
+},
+{
+"fuer": "erwachsene",
+"id": "galerien",
+"info": "Zeitgenössische Kunst und ein Laden voller schöner Dinge aus Naturmaterial, gut mit dem Marktbummel zu verbinden.",
+"karte": "Pepnot galeria, Artà, Mallorca",
+"kat": "Kultur",
+"min": 20,
+"ort": "Artà",
+"pid": "ChIJde5l3QQ8lhIRR-DcF0zLXr8",
+"region": "Betlem und Artà",
+"seite": "Tippbuch",
+"titel": "Galerie Pepnot und Laden BaBam",
+"wetter": [
+"nass",
+"wind"
+]
+},
+{
+"fuer": "familie",
+"id": "sescosines",
+"info": "Burger mit Sobrassada oder Ziegenkäse, im grünen Innenhof. Der Familientipp in Artà: +34 871 57 38 03.",
+"karte": "Ses Cosines Restaurant, Artà, Mallorca",
+"kat": "Essen",
+"min": 20,
+"ort": "Artà, Carrer de Montserrat Blanes 2",
+"pid": "ChIJ_yrNbf89lhIRy0uDMezUPRk",
+"region": "Betlem und Artà",
+"seite": "Tippbuch",
+"titel": "Burger bei Ses Cosines",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "sagripia",
+"info": "Innenhof mit Zitronenbäumen und Kerzenlicht. Ob es noch offen ist, konnte ich nicht bestätigen, vorher prüfen.",
+"karte": "Sa Gripia, Carrer de la Rosa 1, Artà, Mallorca",
+"kat": "Essen",
+"min": 20,
+"ort": "Artà, Carrer de la Rosa 1",
+"region": "Betlem und Artà",
+"seite": "Tippbuch",
+"titel": "Abendessen im Patio von Sa Gripia",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "fornnou",
+"info": "Feines Menü im Boutiquehotel, dazu eine Dachterrasse mit Blick: +34 971 82 92 46.",
+"karte": "Restaurant Forn Nou, Artà, Mallorca",
+"kat": "Essen",
+"min": 20,
+"ort": "Artà, Plaça del Marxando",
+"pid": "ChIJGd5joec9lhIRdI21PovTkjQ",
+"region": "Betlem und Artà",
+"seite": "Tippbuch",
+"titel": "Forn Nou über den Dächern von Artà",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "esserral",
+"info": "Ländliche mallorquinische Küche auf einem alten Landgut, Lamm ist die Spezialität. Laut Führer April bis November: +34 630 60 96 54.",
+"karte": "Restaurante Finca Es Serral, Artà, Mallorca",
+"kat": "Essen",
+"min": 25,
+"monate": [
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11
+],
+"ort": "bei Artà, Straße zur Cala Torta",
+"pid": "ChIJp3ik7So_lhIRqAaG3A9DmSU",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 80",
+"titel": "Essen auf der Finca Es Serral",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "llevant",
+"info": "Start am Parkplatz der Finca s’Alqueria Vella d’Avall. Kurze Tour zur Ermita gut zwei Stunden, zum Aussichtsgipfel Puig de sa Tudossa gut anderthalb Stunden je Strecke.",
+"karte": "Alqueria Vella d'Avall, Artà, Mallorca",
+"kat": "Wandern",
+"min": 30,
+"ort": "nördlich von Artà, Ma-3333",
+"pid": "ChIJhTGR9gg7lhIRb2zK8pKpF6o",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 81, gelber Führer S. 345",
+"titel": "Naturpark Llevant",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "arenalet",
+"info": "Wanderhütte fast allein am Strand, nur zu Fuß erreichbar. Ein echtes Abenteuer mit größeren Kindern; Reservierung bei der Parkverwaltung erfragen.",
+"karte": "Refugi de s'Arenalet, Artà, Mallorca",
+"kat": "Wandern",
+"min": 30,
+"ort": "Naturpark Llevant",
+"pid": "ChIJK3T7m9U8lhIRifh6jI_0NaU",
+"region": "Betlem und Artà",
+"seite": "grüner Führer S. 81",
+"titel": "Übernachten in der Hütte s’Arenalet",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "torta",
+"info": "Naturstrände ohne Bebauung, durch einen kurzen Küstenpfad verbunden. Die letzten Kilometer sind sehr holprig; bei Nordwind nicht baden.",
+"karte": "Cala Torta, Artà, Mallorca",
+"kat": "Strand",
+"min": 40,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "Artà",
+"region": "Betlem und Artà",
+"seite": "gelber Führer S. 342",
+"titel": "Cala Torta und Cala Mitjana",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "wildekueste",
+"info": "Einsame Strände am steinigen Küstenpfad, hin und zurück drei Stunden ohne Badepause. Feste Schuhe und Wasser mitnehmen, unterwegs keine Einkehr.",
+"karte": "Cala Estreta, Artà, Mallorca",
+"kat": "Wandern",
+"min": 40,
+"ort": "ab Cala Estreta bei Artà",
+"pid": "ChIJVSbgVVo9lhIRHEJ0DF8yzVg",
+"region": "Betlem und Artà",
+"seite": "gelber Führer S. 342",
+"titel": "Küstenwanderung zu Cala Matzoc und s’Arenalet",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "sacanova",
+"info": "Wilder langer Strand mit geschützten Dünen und Blick auf das Cap Ferrutx, auch im Winter schön zum Laufen.",
+"karte": "Platja de Sa Canova, Son Serra de Marina, Mallorca",
+"kat": "Strand",
+"min": 20,
+"ort": "Son Serra de Marina",
+"region": "Son Serra de Marina",
+"seite": "Tippbuch",
+"titel": "Dünenstrand Sa Canova",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "familie",
+"id": "surfen",
+"info": "Wellenreiten für Anfänger, ohne Wellen geht es auf die Skateboard-Rampe. Etwas für die Großen: +34 686 49 02 76.",
+"karte": "Offshore Mallorca, Son Serra de Marina",
+"kat": "Wasser",
+"min": 20,
+"ort": "Son Serra de Marina",
+"pid": "ChIJhVwnpPgxlhIRKQsJyii0Jvs",
+"region": "Son Serra de Marina",
+"seite": "Tippbuch",
+"titel": "Surfkurs bei Offshore",
+"wetter": []
+},
+{
+"fuer": "familie",
+"id": "elsol",
+"info": "Beliebtes Familienlokal direkt am Anfang von Sa Canova: +34 971 85 40 29.",
+"karte": "El Sol Sunshine Bar, Son Serra de Marina",
+"kat": "Essen",
+"min": 20,
+"ort": "Son Serra de Marina",
+"pid": "ChIJG1o0mV8wlhIRi7EhYxgzkj0",
+"region": "Son Serra de Marina",
+"seite": "Tippbuch",
+"titel": "El Sol am Strand",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "moomba",
+"info": "Palmen, Wellen, manchmal Live-Musik: +34 613 15 14 68.",
+"karte": "Moomba Beach Café, Son Serra de Marina",
+"kat": "Essen",
+"min": 20,
+"ort": "Son Serra de Marina",
+"pid": "ChIJW8DvJFEwlhIR6P_hNyxAoyY",
+"region": "Son Serra de Marina",
+"seite": "Tippbuch",
+"titel": "Drink im Moomba Beach Café",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "tamarindo",
+"info": "Fisch, Pasta und Pizza auf einer blau beleuchteten Terrasse: +34 644 10 76 53.",
+"karte": "Blue Tamarindo, Son Serra de Marina",
+"kat": "Essen",
+"min": 20,
+"ort": "Son Serra de Marina",
+"pid": "ChIJlXy-7BIxlhIRiQZANFT5vGw",
+"region": "Son Serra de Marina",
+"seite": "Tippbuch",
+"titel": "Blue Tamarindo am Abend",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "burgcap",
+"info": "Über die Mauern laufen, die kleine Kirche ansehen und den Kindern die Sage vom Nebel erzählen, der die Piraten vertrieb.",
+"karte": "Castell de Capdepera, Mallorca",
+"kat": "Kultur",
+"min": 30,
+"ort": "Capdepera",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 82–84, gelber Führer S. 334, Tippbuch",
+"titel": "Burg von Capdepera",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "erwachsene",
+"id": "golf",
+"info": "Zwei 18-Loch-Plätze in der Nähe: Capdepera an der Straße nach Artà und Canyamel bei den Höhlen.",
+"karte": "Capdepera Golf, Mallorca",
+"kat": "Sport",
+"min": 30,
+"ort": "Capdepera oder Canyamel",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 81, 85",
+"titel": "Runde Golf",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "porxada",
+"info": "Essen vom Eichenholzfeuer neben dem 800 Jahre alten Wehrturm. Im Winter oft Betriebsferien, anrufen: +34 971 84 13 10.",
+"karte": "Porxada de Sa Torre, Capdepera",
+"kat": "Essen",
+"min": 30,
+"ort": "Torre de Canyamel",
+"pid": "ChIJA3DJphk-lhIRY9RFuh3PGSA",
+"region": "Capdepera und Cala Ratjada",
+"seite": "gelber Führer S. 334, Tippbuch",
+"titel": "Spanferkel in der Porxada de Sa Torre",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "lorient",
+"info": "Der Treffpunkt im Ort, während die Kinder auf dem Platz spielen. Mittwochs mit Markt: +34 971 56 30 98.",
+"karte": "Cafè-restaurant l'Orient, Capdepera",
+"kat": "Essen",
+"min": 30,
+"ort": "Capdepera, Plaça de l’Orient",
+"pid": "ChIJN1tDZBYWlhIRNoy-svtPEVA",
+"region": "Capdepera und Cala Ratjada",
+"seite": "gelber Führer S. 334, Tippbuch",
+"titel": "Tapas im Café L’Orient",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "march",
+"info": "Skulpturengarten über dem Hafen. Nur mit Führung und Online-Reservierung, laut Stiftung Mo–Fr 10:30 oder 12:00.",
+"karte": "Sa Torre Cega, Jardins Fundación Bartolomé March, Cala Ratjada",
+"kat": "Kultur",
+"min": 35,
+"ort": "Cala Ratjada",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 85, Tippbuch S. 129–130",
+"titel": "Villa March (Sa Torre Cega)",
+"url": "https://www.fundacionbmarch.es/de/cala-ratjada/",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "agulla",
+"info": "Breiter heller Sandstrand mit Dünen und Kiefernwald, im Winter ein schöner leerer Spaziergang.",
+"karte": "Cala Agulla, Mallorca",
+"kat": "Strand",
+"min": 35,
+"ort": "Cala Ratjada",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 85, roter Führer S. 64, gelber Führer S. 338",
+"titel": "Cala Agulla",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "familie",
+"id": "safont",
+"info": "Sandstrand, der sanft ins Wasser abfällt, gut für kleine Kinder.",
+"karte": "Cala de sa Font, Capdepera, Mallorca",
+"kat": "Strand",
+"min": 35,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "bei Cala Ratjada",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 85, roter Führer S. 66",
+"titel": "Cala de sa Font",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "tauchen",
+"info": "Felsbucht mit klarem Wasser, der Führer nennt hier die Tauchschule Mero.",
+"karte": "Mero Diving, Cala Ratjada",
+"kat": "Wasser",
+"min": 35,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "Cala Lliteres, Cala Ratjada",
+"pid": "ChIJ59J2Fv8WlhIRa13MCQIlU2E",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 85, gelber Führer S. 338",
+"titel": "Schnuppertauchen oder Schnorcheln",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "mamapizza",
+"info": "Pizza und Pasta mit Blick aufs Wasser, unkompliziert mit Kindern. Im Winter vorher anrufen: +34 971 56 37 40.",
+"karte": "Mama Pizza, Avinguda d'Amèrica 6, Cala Ratjada",
+"kat": "Essen",
+"min": 35,
+"ort": "Cala Ratjada, Avinguda d’Amèrica 6",
+"region": "Capdepera und Cala Ratjada",
+"seite": "grüner Führer S. 85",
+"titel": "Mama Pizza am Hafen",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "covesarta",
+"info": "Riesige Säle direkt über dem Meer, ein 25 Meter hoher Stalagmit und Säulen, die beim Anschlagen klingen. Trocken bei jedem Wetter.",
+"karte": "Coves d'Artà, Canyamel, Mallorca",
+"kat": "Ausflug",
+"min": 35,
+"ort": "Canyamel",
+"region": "Capdepera und Cala Ratjada",
+"seite": "gelber Führer S. 334",
+"titel": "Tropfsteinhöhlen Coves d’Artà",
+"wetter": [
+"nass"
+]
+},
+{
+"fuer": "alle",
+"id": "mesquida",
+"info": "Rund 500 Meter Sand vor einer geschützten Dünenlandschaft.",
+"karte": "Cala Mesquida, Capdepera, Mallorca",
+"kat": "Strand",
+"min": 35,
+"ort": "bei Capdepera",
+"region": "Capdepera und Cala Ratjada",
+"seite": "roter Führer S. 66, gelber Führer S. 338",
+"titel": "Cala Mesquida",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "agullamesquida",
+"info": "Etwa eine Stunde je Strecke durch Kiefernwald, teils mit Steinmännchen markiert.",
+"karte": "Cala Agulla, Mallorca",
+"kat": "Wandern",
+"min": 35,
+"ort": "Cala Ratjada",
+"region": "Capdepera und Cala Ratjada",
+"seite": "gelber Führer S. 338",
+"titel": "Von der Cala Agulla zur Cala Mesquida",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "calagat",
+"info": "Fischkutter und Netze anschauen, dann in zehn Minuten am Wasser entlang zur kleinen Bucht Cala Gat.",
+"karte": "Cala Gat, Cala Ratjada, Mallorca",
+"kat": "Ausflug",
+"min": 35,
+"ort": "Cala Ratjada",
+"region": "Capdepera und Cala Ratjada",
+"seite": "roter Führer S. 64, gelber Führer S. 336–338",
+"titel": "Hafen, Promenade und Cala Gat",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "familie",
+"id": "canyamel",
+"info": "Ruhig, wenig Verkehr, kurze Wege und klares Wasser. Laut Führer eines der kinderfreundlichsten Ziele der Insel.",
+"karte": "Platja de Canyamel, Mallorca",
+"kat": "Strand",
+"min": 35,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "Canyamel",
+"region": "Capdepera und Cala Ratjada",
+"seite": "roter Führer S. 67",
+"titel": "Strand von Canyamel",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "voro",
+"info": "Degustationsmenü von Álvaro Salazar, lange vorher reservieren und Saison prüfen: +34 871 81 13 50.",
+"karte": "VORO Restaurant, Canyamel",
+"kat": "Essen",
+"min": 35,
+"ort": "Canyamel, Cap Vermell Grand Hotel",
+"pid": "ChIJGWe1G_MVlhIRi3JLd51CDVQ",
+"region": "Capdepera und Cala Ratjada",
+"seite": "Tippbuch",
+"titel": "Voro: zwei Sterne für einen besonderen Abend",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "trobar",
+"info": "Geschirr, Spiegel und Möbel stammen von Künstlern: +34 697 28 79 56.",
+"karte": "trobar, Cala Ratjada",
+"kat": "Essen",
+"min": 35,
+"ort": "Cala Ratjada, Carrer de l’Agulla 18",
+"pid": "ChIJyasR_8MXlhIREAbRWu7W7-s",
+"region": "Capdepera und Cala Ratjada",
+"seite": "Tippbuch",
+"titel": "Cocktails und Kunst im Trobar",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "senzill",
+"info": "Menüs mit Zutaten aus dem eigenen Garten. Das Hotel ist da, das Bistro vorher anfragen: +34 971 81 87 96.",
+"karte": "Hotel Rural Predi Son Jaumell, Capdepera",
+"kat": "Essen",
+"min": 35,
+"ort": "bei Capdepera, Straße zur Cala Mesquida",
+"pid": "ChIJHcZaRiUWlhIRZEjFTClmky8",
+"region": "Capdepera und Cala Ratjada",
+"seite": "Tippbuch",
+"titel": "Bistro Senzill auf dem Landgut Son Jaumell",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "marchkonzert",
+"info": "Musik unter freiem Himmel zu Füßen des Turms. Programm bei der Stiftung prüfen.",
+"karte": "Sa Torre Cega, Jardins Fundación Bartolomé March, Cala Ratjada",
+"kat": "Kultur",
+"min": 35,
+"monate": [
+7,
+8
+],
+"ort": "Cala Ratjada",
+"region": "Capdepera und Cala Ratjada",
+"seite": "gelber Führer S. 337, Tippbuch S. 130",
+"titel": "Sommerkonzert im Park der Villa March",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "aloe",
+"info": "Felder und Herstellung ansehen, den Saft probieren: +34 971 59 91 29.",
+"karte": "Granja d'Àloe vera Mallorca, Santa Margalida",
+"kat": "Ausflug",
+"min": 25,
+"ort": "bei Santa Margalida, Straße nach Artà",
+"pid": "ChIJR89WoMUzlhIR3T4xOqjIKjQ",
+"region": "Can Picafort und Albufera",
+"seite": "Tippbuch",
+"titel": "Aloe-Vera-Farm",
+"url": "https://aloe-mallorca.com",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "sonreal",
+"info": "Drei Wege führen von der Finca Son Real zu über hundert Gräbern direkt am Meer. Mit Kindern einen der beiden kürzeren nehmen, vorbei an Schafen und schwarzen Schweinen.",
+"karte": "Necròpolis de Son Real, Mallorca",
+"kat": "Wandern",
+"min": 30,
+"ort": "Can Picafort",
+"pid": "ChIJN0dwzB4xlhIR0XxvBRrjfsk",
+"region": "Can Picafort und Albufera",
+"seite": "Tippbuch S. 107",
+"titel": "Totenstadt von Son Real",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "skulpturen",
+"info": "Die großen Frauenfiguren von Joan Bennàssar am Ufer zwischen Hafen und Son Bauló suchen, ein flacher Spaziergang.",
+"karte": "Passeig Enginyer Antoni Garau, Can Picafort",
+"kat": "Ausflug",
+"min": 30,
+"ort": "Can Picafort",
+"region": "Can Picafort und Albufera",
+"titel": "Skulpturen an der Promenade",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "familie",
+"id": "refugi",
+"info": "Einfache Schutzhütte allein im Naturgebiet, Reservierung über die Balearen-Regierung.",
+"karte": "Refugi Son Real, Santa Margalida",
+"kat": "Wandern",
+"min": 30,
+"ort": "Finca Son Real",
+"pid": "ChIJk4ccXI0xlhIRdK0ZrunADIo",
+"region": "Can Picafort und Albufera",
+"seite": "Tippbuch S. 107",
+"titel": "Übernachten im Refugi de Son Real",
+"wetter": []
+},
+{
+"fuer": "familie",
+"id": "albufera",
+"info": "Flache Wege, Stege und Beobachtungshütten. Im Winter sind besonders viele Vögel da. Laut Führer Fernglas- und Radverleih am Eingang, vorher prüfen.",
+"karte": "Parc Natural de s'Albufera de Mallorca, Muro",
+"kat": "Ausflug",
+"min": 35,
+"ort": "Platja de Muro",
+"region": "Can Picafort und Albufera",
+"seite": "grüner Führer S. 77–79",
+"titel": "Albufera mit dem Fahrrad",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "familie",
+"id": "bateman",
+"info": "Kleine Ausstellung über Wasser, Vögel und Menschen im Sumpfgebiet, gut mit der Radtour zu verbinden.",
+"karte": "Can Bateman, Parc Natural de s'Albufera de Mallorca",
+"kat": "Kultur",
+"min": 35,
+"ort": "im Naturpark Albufera",
+"region": "Can Picafort und Albufera",
+"seite": "grüner Führer S. 77–78",
+"titel": "Museum Can Bateman",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "ponderosa",
+"info": "Paella mit den Füßen im Sand. Saison prüfen: +34 971 18 41 18.",
+"karte": "Ponderosa Beach, Can Picafort",
+"kat": "Essen",
+"min": 35,
+"ort": "Casetes des Capellans, bei Can Picafort",
+"pid": "ChIJH_mAoXgylhIRllRWrtelaWQ",
+"region": "Can Picafort und Albufera",
+"seite": "Tippbuch",
+"titel": "Ponderosa Beach",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "espinagada",
+"info": "Würziger Blechkuchen mit Gemüse und Aal, das Gericht zu Sant Antoni. Gibt es nur rund um Mitte Januar.",
+"karte": "Bäckerei, Sa Pobla, Mallorca",
+"kat": "Essen",
+"min": 40,
+"monate": [
+1
+],
+"ort": "Sa Pobla, Muro und Alcúdia",
+"region": "Can Picafort und Albufera",
+"seite": "grüner Führer S. 79",
+"titel": "Espinagada probieren",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "lospatos",
+"info": "Mallorquinische Küche und Fleisch vom Holzkohlengrill, im Januar laut Führer auch Aal: +34 971 89 02 65.",
+"karte": "Restaurante Los Patos, Port d'Alcúdia",
+"kat": "Essen",
+"min": 40,
+"ort": "Port d’Alcúdia, Camí de Can Blau 42",
+"region": "Can Picafort und Albufera",
+"seite": "grüner Führer S. 75, Tippbuch",
+"titel": "Los Patos bei der Albufera",
+"wetter": []
+},
+{
+"fuer": "erwachsene",
+"id": "fusion19",
+"info": "Sterneküche mit asiatischem Einschlag, nebenan gibt es Sushi: +34 971 89 42 59.",
+"karte": "Fusion19 Restaurant, Platja de Muro",
+"kat": "Essen",
+"min": 40,
+"ort": "Platja de Muro",
+"pid": "ChIJ-y08KCItlhIROQvnC7bxB4w",
+"region": "Can Picafort und Albufera",
+"seite": "Tippbuch",
+"titel": "Fusion19",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "stadtmauer",
+"info": "Auf der Mauer gehen, durch die beiden alten Stadttore, zur Kirche Sant Jaume. Am besten sonntags oder dienstags zum Markt.",
+"karte": "Muralles d'Alcúdia, Mallorca",
+"kat": "Kultur",
+"min": 45,
+"ort": "Alcúdia",
+"region": "Alcúdia",
+"seite": "grüner Führer S. 74–75",
+"titel": "Stadtmauer und Altstadt von Alcúdia",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "familie",
+"id": "pollentia",
+"info": "Ausgrabungen mit kleinem Theater und Museum. Im Winter Di–Fr 10–16 Uhr, Sa und So 10–14 Uhr.",
+"karte": "Ciutat Romana de Pol·lèntia, Alcúdia",
+"kat": "Kultur",
+"min": 45,
+"ort": "Alcúdia",
+"region": "Alcúdia",
+"seite": "grüner Führer S. 74, Tippbuch",
+"titel": "Römische Stadt Pollentia",
+"url": "https://alcudiamallorca.com/pdf/brochures/alcudia/multi/POLLENTIA.pdf",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "familie",
+"id": "portalcudia",
+"info": "Kilometerlanger feiner Sand, sehr flach und dadurch ideal mit kleinen Kindern.",
+"karte": "Platja d'Alcúdia, Port d'Alcúdia",
+"kat": "Strand",
+"min": 45,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "Port d’Alcúdia",
+"region": "Alcúdia",
+"seite": "grüner Führer S. 76",
+"titel": "Strand von Port d’Alcúdia",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "familie",
+"id": "hidropark",
+"info": "Rutschen als Abwechslung zum Strand, nur im Sommer.",
+"karte": "Hidropark Alcúdia",
+"kat": "Wasser",
+"min": 45,
+"monate": [
+6,
+7,
+8,
+9
+],
+"ort": "Port d’Alcúdia, Avinguda Tucán",
+"region": "Alcúdia",
+"seite": "grüner Führer S. 76",
+"titel": "Wasserpark Hidropark",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "alcanada",
+"info": "Terrasse über dem Wasser mit Blick auf die Leuchtturminsel: +34 971 54 56 11.",
+"karte": "Restaurant La Terraza, Alcúdia",
+"kat": "Essen",
+"min": 50,
+"ort": "Alcúdia, Plaça Pompeu Fabra",
+"pid": "ChIJicBOOhUslhIR4IWYdxsn4xM",
+"region": "Alcúdia",
+"seite": "Tippbuch",
+"titel": "La Terraza Alcanada",
+"wetter": []
+},
+{
+"fuer": "alle",
+"id": "solivellas",
+"info": "Öl aus eigenem Anbau vor Ort kaufen, werktags vormittags: +34 626 01 03 40.",
+"karte": "Oli Solivellas, Alcúdia",
+"kat": "Ausflug",
+"min": 50,
+"ort": "bei Alcúdia, Ma-2201",
+"pid": "ChIJbV1WSGjTlxIR4ESnlStzqdc",
+"region": "Alcúdia",
+"seite": "Tippbuch",
+"titel": "Olivenöl direkt vom Gut Solivellas",
+"wetter": [
+"gut",
+"nass",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "bassablanca",
+"info": "Kinderporträts aus vier Jahrhunderten, Skulpturenpark mit Tieren aus Stein und Rosengarten. Di–Sa 10–17:30 Uhr, von März an bis 18 Uhr.",
+"karte": "Museu Sa Bassa Blanca, Alcúdia",
+"kat": "Kultur",
+"min": 55,
+"ort": "Es Mal Pas, Alcúdia",
+"region": "Alcúdia",
+"seite": "grüner Führer S. 74",
+"titel": "Museum Sa Bassa Blanca",
+"url": "https://msbb.org/ca/informacio-general/horaris-i-tarifes",
+"wetter": [
+"gut",
+"nass",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "victoria",
+"info": "Kurze Waldwege rund um die Einsiedelei, danach auf der Terrasse des Mirador de la Victòria mit Meerblick essen: +34 971 54 71 73.",
+"karte": "Ermita de la Victòria, Alcúdia",
+"kat": "Ausflug",
+"min": 55,
+"ort": "Halbinsel Victòria, Alcúdia",
+"region": "Alcúdia",
+"seite": "grüner Führer S. 76",
+"titel": "Ermita de la Victòria mit Mittagessen",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "portpollenca",
+"info": "Spazierweg direkt am Wasser. Zum Essen nennt der Führer La Llonja und Stay am Hafen, beide gibt es noch.",
+"karte": "Passeig Voramar, Port de Pollença",
+"kat": "Ausflug",
+"min": 55,
+"ort": "Port de Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 68, 73",
+"titel": "Promenade von Port de Pollença",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "segeln",
+"info": "Die Bucht ist geschützt und gut für Anfänger. Der Führer nennt Sail & Surf am Passeig Saralegui.",
+"karte": "Segelschule, Port de Pollença, Mallorca",
+"kat": "Wasser",
+"min": 55,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "Port de Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 69",
+"titel": "Segel- oder Surfkurs",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "calvari",
+"info": "Für jeden Tag des Jahres eine Stufe. Kinder zählen lassen, oben gibt es den Blick über die Stadt.",
+"karte": "El Calvari, Pollença",
+"kat": "Ausflug",
+"min": 60,
+"ort": "Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 70–71",
+"titel": "Die 365 Stufen des Kalvarienbergs",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "pollenca",
+"info": "Gassen, Hahnenbrunnen und Cafés an der Plaça Major, dazu die alte Römische Brücke. Sonntags ist Markt.",
+"karte": "Plaça Major, Pollença",
+"kat": "Ausflug",
+"min": 60,
+"ort": "Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 68–72",
+"titel": "Altstadt von Pollença",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "erwachsene",
+"id": "bennassar",
+"info": "Zwei kleine Künstlerhäuser, nur wenige Schritte auseinander. Öffnungszeiten vorher prüfen.",
+"karte": "Museu Dionís Bennàssar, Pollença",
+"kat": "Kultur",
+"min": 60,
+"ort": "Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 71–72",
+"titel": "Museen Dionís Bennàssar und Martí Vicenç",
+"wetter": [
+"nass",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "puigmaria",
+"info": "Aufstieg zum alten Kloster mit großem Rundblick. Der Führer rechnet mit knapp zwei Stunden.",
+"karte": "Santuari del Puig de Maria, Pollença",
+"kat": "Wandern",
+"min": 60,
+"ort": "Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 72",
+"titel": "Puig de Maria",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "santvicenc",
+"info": "Türkise Buchten mit Blick auf die Felswand des Cavall Bernat.",
+"karte": "Cala Sant Vicenç, Pollença",
+"kat": "Strand",
+"min": 60,
+"ort": "nördlich von Pollença",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 73",
+"titel": "Cala Sant Vicenç",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "platjaformentor",
+"info": "Schmaler Sandstrand unter Pinien. Der Strand bleibt auch während der Sommersperre mit dem Auto erreichbar.",
+"karte": "Platja de Formentor, Mallorca",
+"kat": "Strand",
+"min": 75,
+"monate": [
+5,
+6,
+7,
+8,
+9,
+10
+],
+"ort": "Cala Pi de la Posada",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 73",
+"titel": "Strand von Formentor",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "figuera",
+"info": "Zwei ursprüngliche Buchten für Leute, die gern zu Fuß gehen, zur Cala Murta sind es rund zwei Kilometer.",
+"karte": "Cala Figuera, Formentor, Pollença",
+"kat": "Strand",
+"min": 80,
+"ort": "Halbinsel Formentor",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 73",
+"titel": "Cala Figuera und Cala Murta",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "formentor",
+"info": "Spektakuläre Bergstraße. Jetzt im Winter mit dem eigenen Auto erlaubt; 2027 voraussichtlich Mitte Mai bis Mitte Oktober von 10 bis 22 Uhr gesperrt.",
+"karte": "Far de Formentor, Mallorca",
+"kat": "Ausflug",
+"min": 90,
+"ort": "Formentor",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 73",
+"titel": "Leuchtturm am Cap Formentor",
+"url": "https://www.adac.de/news/mallorca-cap-formentor-zufahrt-trotz-sperrungen/",
+"wetter": [
+"gut"
+]
+},
+{
+"fuer": "alle",
+"id": "sonnenaufgang",
+"info": "Früh los und Picknick mitnehmen. Im Winter geht die Sonne erst nach acht Uhr auf, da ist es sogar machbar.",
+"karte": "Far de Formentor, Mallorca",
+"kat": "Ausflug",
+"min": 90,
+"ort": "Formentor",
+"region": "Pollença und Formentor",
+"seite": "grüner Führer S. 73",
+"titel": "Sonnenaufgang am Cap Formentor",
+"wetter": []
+},
+{
+"fuer": "familie",
+"id": "drach",
+"info": "Höhle mit unterirdischem See und kurzem Konzert. Karten vorab online kaufen.",
+"karte": "Coves del Drach, Porto Cristo",
+"kat": "Ausflug",
+"min": 40,
+"ort": "Porto Cristo",
+"region": "Manacor",
+"titel": "Coves del Drach",
+"wetter": [
+"nass",
+"wind"
+]
+},
+{
+"fuer": "familie",
+"id": "nadal",
+"info": "Sportmuseum mit Simulatoren zum Mitmachen, stark für größere Kinder.",
+"karte": "Rafa Nadal Museum, Manacor",
+"kat": "Ausflug",
+"min": 40,
+"ort": "Manacor",
+"region": "Manacor",
+"titel": "Rafa Nadal Museum",
+"wetter": [
+"nass",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "museumanacor",
+"info": "Frühgeschichte und römische Funde in einem alten Turm, Prunkstück ist das Mosaik von Son Peretó. Öffnungszeiten prüfen.",
+"karte": "Museu de Manacor, Torre dels Enagistes",
+"kat": "Kultur",
+"min": 40,
+"ort": "Torre dels Enagistes, Manacor",
+"pid": "ChIJg9JjggJJlhIRUnMeSYQhOOY",
+"region": "Manacor",
+"seite": "gelber Führer S. 325",
+"titel": "Museum im Wehrturm von Manacor",
+"wetter": [
+"nass",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "claustre",
+"info": "Ruhiger Innenhof mit Orangenbäumen, danach Markthalle und Cafés an der Plaça de sa Bassa.",
+"karte": "Sant Vicenç Ferrer, Plaça del Convent, Manacor",
+"kat": "Ausflug",
+"min": 40,
+"ort": "Manacor, Plaça del Convent",
+"pid": "ChIJsaJqMqZJlhIR7BtMchXvNEY",
+"region": "Manacor",
+"seite": "gelber Führer S. 324–325",
+"titel": "Kreuzgang und Markthalle von Manacor",
+"wetter": [
+"gut",
+"wind"
+]
+},
+{
+"fuer": "alle",
+"id": "marmelade",
+"info": "Über 30 Sorten aus dem Kloster, auch pikante. Der Führer ist älter, Verkauf vorher erfragen.",
+"karte": "Monestir Santa Família, Manacor",
+"kat": "Essen",
+"min": 40,
+"ort": "Benediktinerinnen, Manacor",
+"pid": "ChIJkwOVPAVJlhIRyK5JzSaUiXA",
+"region": "Manacor",
+"seite": "gelber Führer S. 327",
+"titel": "Klostermarmelade aus Manacor",
+"wetter": []
+}
+]
+}
