@@ -70,20 +70,36 @@
    "info": "Haushalt, Deko und fast alles andere, im selben Gewerbegebiet."
   },
   {
-   "gruppe": "Essen",
-   "titel": "Restaurant Mo-Ray by Melissa",
+   "gruppe": "Restaurants",
+   "titel": "Mo-Ray by Melissa",
    "ort": "Artà, Carrer de les Roques 13",
    "karte": "Mo-Ray by Melissa, Carrer de les Roques 13, Artà",
    "pid": "ChIJoT5wSCU9lhIREN543aRshiI",
    "info": "Mit Innenhof, mittags auch Menü: +34 621 26 86 68."
   },
   {
-   "gruppe": "Essen",
+   "gruppe": "Restaurants",
    "titel": "Ponderosa Beach",
    "ort": "Can Picafort, Casetes des Capellans",
    "karte": "Ponderosa Beach, Can Picafort",
    "pid": "ChIJH_mAoXgylhIRllRWrtelaWQ",
    "info": "Direkt am Strand, am besten reservieren: +34 971 18 41 18."
+  },
+  {
+   "gruppe": "Restaurants",
+   "titel": "Tolos Bar & Restaurant",
+   "ort": "Port de Pollença, Passeig de Londres 4",
+   "karte": "Tolos Bar & Restaurant, Port de Pollença",
+   "pid": "ChIJG665rCHVlxIRhK8mgdiiUHw",
+   "info": "Direkt am Meer, mit Paella und Pizza. Montag und Dienstag zu: +34 971 86 40 46."
+  },
+  {
+   "gruppe": "Restaurants",
+   "titel": "Vent Portixol",
+   "ort": "Palma, Carrer del Vicari Joaquim Fuster 85",
+   "karte": "Vent Portixol, Palma",
+   "pid": "ChIJCXqS73KTlxIRy7cUjdLJQCc",
+   "info": "Bar mit Meerblick im Viertel Portixol, auch zum Frühstücken und Brunchen."
   },
   {
    "gruppe": "Palma und Umgebung",
